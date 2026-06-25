@@ -1,0 +1,27 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada10" name="Update Application" defaultSuccessPortDefinition="tlads0#ada10#spd14" defaultErrorPortDefinition="tlads0#ada10#epd14">
+  <InputPortDefinition id="tlads0#ada10#ipd14" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada10#ipd14#sf55" to="tlads0#ada10#svu10">
+      <ParameterBinding id="tlads0#ada10#ipd14#sf55#par155" source="tlads0#ada10#ipd14#pdp81" target="tlads0#ada10#svu10.as13#role4.cls15#att32" name="application_review_oid - Application Review.oid(review)"/>
+      <ParameterBinding id="tlads0#ada10#ipd14#sf55#par156" source="tlads0#ada10#ipd14#pdp83" target="tlads0#ada10#svu10.cls16#att37" name="status - status"/>
+      <ParameterBinding id="tlads0#ada10#ipd14#sf55#par157" source="tlads0#ada10#ipd14#pdp82" target="tlads0#ada10#svu10#sc17#kcond11.cls16#att36" name="application_oid - KeyCondition11 [oid]"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada10#ipd14#pdp81" name="application_review_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada10#ipd14#pdp82" name="application_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada10#ipd14#pdp83" name="status" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada10#spd14" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ada10#spd14#pdp92" name="application_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#ada10#epd14" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="425" gr:y="105" id="tlads0#ada10#svu10" action="update" dataBinding="cls16">
+      <ConditionalExpression id="tlads0#ada10#svu10#sc17" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada10#svu10#sc17#kcond11" name="KeyCondition11" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada10#svu10#sf56" to="tlads0#ada10#spd14">
+        <ParameterBinding id="tlads0#ada10#svu10#sf56#par166" source="cls16#att36Array" target="tlads0#ada10#spd14#pdp92" name="oid - application_oid"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada10#svu10#ef13" to="tlads0#ada10#epd14" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

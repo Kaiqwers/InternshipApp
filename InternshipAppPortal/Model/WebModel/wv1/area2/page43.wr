@@ -1,0 +1,36 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page43" name="Edit Student" protected="true" gr:x="130" gr:y="515">
+  <ViewComponents>
+    <Form id="wv1#area2#page43#frm15" name="Edit Account Form" gr:x="0" gr:y="0">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls17"/>
+      <ConditionalExpression id="wv1#area2#page43#frm15#sc42" defaultPolicy="emptyAlwaysApplied" booleanOperator="and">
+        <KeyCondition id="wv1#area2#page43#frm15#sc42#kcond20" name="KeyCondition8" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page43#frm15#oslte80" name="On Select Event 11" validate="true">
+          <NavigationFlow id="wv1#area2#page43#frm15#oslte80#nf142" to="wv1#area2#act70">
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par895" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par896" name="degreeProgram - degreeProgram" source="{wv1#area2#page43#frm15#fld56}value" target="wv1#area2#act70.InternshipAppPortalDataService$pdp49"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par897" name="fullName - fullName" source="{wv1#area2#page43#frm15#fld53}value" target="wv1#area2#act70.InternshipAppPortalDataService$pdp47"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par898" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par899" name="oid - PASSING - student_oid" target="wv1#area2#act70.InternshipAppPortalDataService$pdp46" sourceParameter="wv1#area2#page43#prd35"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par900" name="studentCode - studentCode" source="{wv1#area2#page43#frm15#fld54}value" target="wv1#area2#act70.InternshipAppPortalDataService$pdp48"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par901" name="yearOfStudy - yearOfStudy" source="{wv1#area2#page43#frm15#fld55}value" target="wv1#area2#act70.InternshipAppPortalDataService$pdp50"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par902" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par903" name="role - PASSING - PASSING" sourceParameterBinding="wv1#area2#page41#dtl15#oslte77#nf138#par877" passing="true"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par904" name="email - PASSING - PASSING" sourceParameterBinding="wv1#area2#page41#dtl15#oslte77#nf138#par873" passing="true"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par905" name="student_oid - PASSING" source="wv1#page14#prd10" passing="true"/>
+            <ParameterBinding id="wv1#area2#page43#frm15#oslte80#nf142#par906" name="yearOfStudy - PASSING" source="wv1#page14#prd11" passing="true"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <Field id="wv1#area2#page43#frm15#fld53" name="fullName" type="string" modifiable="true"/>
+      <Field id="wv1#area2#page43#frm15#fld54" name="studentCode" type="string" modifiable="true"/>
+      <Field id="wv1#area2#page43#frm15#fld55" name="yearOfStudy" type="string" modifiable="true"/>
+      <Field id="wv1#area2#page43#frm15#fld56" name="degreeProgram" type="string" modifiable="true"/>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area2#page43#prd35" name="student_oid" type="integer"/>
+    <Parameter id="wv1#area2#page43#prd36" name="yearOfStudy" type="string"/>
+  </Parameters>
+</Page>

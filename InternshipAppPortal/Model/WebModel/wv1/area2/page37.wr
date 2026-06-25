@@ -1,0 +1,33 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page37" name="Student Applications" protected="true" gr:x="110" gr:y="260">
+  <ViewComponents>
+    <Hierarchy id="wv1#area2#page37#hinu16" gr:x="0" gr:y="0" distinct="false" levelOrder="wv1#area2#page37#hinu16#hiulvl17">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+      <HierarchyLevel id="wv1#area2#page37#hinu16#hiulvl17" name="Application level">
+        <DataBinding classServiceRes="InternshipAppPortalDataService$cls16"/>
+        <AssociationRoleChainAttribute classServiceRole="InternshipAppPortalDataService$role17"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att37"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att38"/>
+        <ConditionalExpression id="wv1#area2#page37#hinu16#hiulvl17#sc37" defaultPolicy="fill" booleanOperator="and">
+          <AssociationRoleCondition id="wv1#area2#page37#hinu16#hiulvl17#sc37#rcond20" name="RoleCondition12" predicate="in" implied="false">
+            <AssociationRoleConditionRole classServiceRoleExpr="InternshipAppPortalDataService$role2.InternshipAppPortalDataService$role16"/>
+          </AssociationRoleCondition>
+        </ConditionalExpression>
+      </HierarchyLevel>
+      <ConditionalExpression id="wv1#area2#page37#hinu16#sc38" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="wv1#area2#page37#hinu16#sc38#rcond21" name="RoleCondition14" predicate="in" implied="false">
+          <AssociationRoleConditionRole classServiceRoleExpr="InternshipAppPortalDataService$role18.InternshipAppPortalDataService$role2.InternshipAppPortalDataService$role16"/>
+        </AssociationRoleCondition>
+      </ConditionalExpression>
+    </Hierarchy>
+    <MyProfile id="wv1#area2#page37#myp9" gr:x="255" gr:y="20">
+      <DataFlow id="wv1#area2#page37#myp9#df26" to="wv1#area2#page37#hinu16">
+        <ParameterBinding id="wv1#area2#page37#myp9#df26#par853" name="InternshipAppPortalDataService - oid - RoleCondition12 [oid]" source="data._be_InternshipAppPortalDataService$userOID" target="wv1#area2#page37#hinu16#hiulvl17#sc37#rcond20._be_userOID"/>
+        <ParameterBinding id="wv1#area2#page37#myp9#df26#par854" name="InternshipAppPortalDataService - oid - RoleCondition14 [oid]" source="data._be_InternshipAppPortalDataService$userOID" target="wv1#area2#page37#hinu16#sc38#rcond21._be_userOID"/>
+      </DataFlow>
+    </MyProfile>
+  </ViewComponents>
+</Page>

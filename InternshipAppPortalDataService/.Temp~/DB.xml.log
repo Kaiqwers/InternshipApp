@@ -1,0 +1,157 @@
+[25 May 2026 20:27:11] Building database metadata model
+[25 May 2026 20:27:11] Properties: {includeTables=true, processColumnsUsingSelect=, readIndexes=null, tableRegex=null, includePrimaryKeys=true, outputPath=C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\DB.xml, driverClass=org.postgresql.Driver, includeSynonyms=true, derby.system.home=C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\.metadata\.plugins\com.webratio.commons.db\derby, metaDataProviderClass=com.webratio.commons.db.metadata.PostgreSQLMetaDataProvider, readSQLDefinitions=true, includeViews=true, schemaRegex=null, includeForeignKeys=true, retrieveAllNames=false, outputLogPath=C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\DB.xml.log, eventSocketPort=52174, url=jdbc:postgresql://localhost:5432/internship_db, tablesToRefresh=, readProcedures=null, eventSocketClient=com.webratio.commons.net.EventSocketClient@4d1bf319, partialRefresh=false, username=postgres}
+[25 May 2026 20:27:11] URL: jdbc:postgresql://localhost:5432/internship_db
+[25 May 2026 20:27:11] Product name: PostgreSQL
+[25 May 2026 20:27:11] Product version: 17.6
+[25 May 2026 20:27:11] Driver name: PostgreSQL JDBC Driver
+[25 May 2026 20:27:11] Driver version: 42.7.11
+[25 May 2026 20:27:11] Driver major version: 42
+[25 May 2026 20:27:11] Driver minor version: 7
+[25 May 2026 20:27:11] Identifier quote string: 7
+[25 May 2026 20:27:11] Retrieving schemas
+[25 May 2026 20:27:11]   Found schema: information_schema
+[25 May 2026 20:27:11]   Found schema: pg_catalog
+[25 May 2026 20:27:11]   Found schema: public
+[25 May 2026 20:27:11] Retrieving sequences
+[25 May 2026 20:27:11] Retrieving [TABLE, VIEW, SYNONYM] for schema 'information_schema'
+[25 May 2026 20:27:11] Retrieving [TABLE, VIEW, SYNONYM] for schema 'pg_catalog'
+[25 May 2026 20:27:11] Retrieving [TABLE, VIEW, SYNONYM] for schema 'public'
+[25 May 2026 20:27:11]   Found 'public.WR_DELETE_HISTORY' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.admin' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.application' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.application_review' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.company' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.document' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.internship_offer' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.notification' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.student' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.user' [type = TABLE]
+[25 May 2026 20:27:11]   Found 'public.company_view' [type = VIEW]
+[25 May 2026 20:27:11]   Found 'public.offers_view' [type = VIEW]
+[25 May 2026 20:27:11] Retrieving columns for 'public.WR_DELETE_HISTORY' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: OID [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: OBJECT_ID [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: CLASS_ID [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: DELETED_AT [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.WR_DELETE_HISTORY' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: OID
+[25 May 2026 20:27:11] Retrieving columns for 'public.admin' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: fullname [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: permissionlevel [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_toid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.admin' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.application' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: status [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: appliedat [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11]   Found column: student_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: application_review_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: internship_offer_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.application' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.application_review' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: decision [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: notes [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: reviewedat [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11]   Found column: company_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.application_review' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.company' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: name [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: industry [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: website [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: description [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_toid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.company' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.document' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: type [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: fileurl [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: uploadedat [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: application_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.document' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.internship_offer' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: title [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: description [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: location [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: deadline [type = date][SQL/XOPEN type = 91][size = 13][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: status [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: createdat [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11]   Found column: company_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: company_toid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.internship_offer' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.notification' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: title [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: message [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: type [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: isread [type = bool][SQL/XOPEN type = -7][size = 1][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: createdat [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11]   Found column: user_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: application_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_toid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.notification' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.student' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: fullname [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: studentcode [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: degreeprogram [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: yearofstudy [type = varchar][SQL/XOPEN type = 12][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_toid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.student' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.user' [type = TABLE]
+[25 May 2026 20:27:11]   Found column: oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: user_id [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: secret_key [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: email [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: role [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: status [type = varchar][SQL/XOPEN type = 12][size = 255][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: createdat [type = timestamp][SQL/XOPEN type = 93][size = 29][dec. digits = 6]
+[25 May 2026 20:27:11]   Found column: admin_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.user' [type = TABLE]
+[25 May 2026 20:27:11]   Found primary key column: oid
+[25 May 2026 20:27:11] Retrieving columns for 'public.company_view' [type = VIEW]
+[25 May 2026 20:27:11]   Found column: s_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: t_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.company_view' [type = VIEW]
+[25 May 2026 20:27:11] Retrieving columns for 'public.offers_view' [type = VIEW]
+[25 May 2026 20:27:11]   Found column: s_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11]   Found column: t_oid [type = int4][SQL/XOPEN type = 4][size = 10][dec. digits = 0]
+[25 May 2026 20:27:11] Retrieving primary keys for 'public.offers_view' [type = VIEW]
+[25 May 2026 20:27:11] Retrieving foreign keys for 'public.WR_DELETE_HISTORY' [type = TABLE]
+[25 May 2026 20:27:11] Retrieving foreign keys for 'public.admin' [type = TABLE]
+[25 May 2026 20:27:11] Retrieving foreign keys for 'public.application' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column application_review_oid references application_review(oid)
+[25 May 2026 20:27:12]   Found foreign key: column internship_offer_oid references internship_offer(oid)
+[25 May 2026 20:27:12]   Found foreign key: column student_oid references student(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.application_review' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column company_oid references company(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.company' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column user_oid references user(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.document' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column application_oid references application(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.internship_offer' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column company_oid references company(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.notification' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column application_oid references application(oid)
+[25 May 2026 20:27:12]   Found foreign key: column user_oid references user(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.student' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column user_oid references user(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.user' [type = TABLE]
+[25 May 2026 20:27:12]   Found foreign key: column admin_oid references admin(oid)
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.company_view' [type = VIEW]
+[25 May 2026 20:27:12] Retrieving foreign keys for 'public.offers_view' [type = VIEW]
+[25 May 2026 20:27:12] Database metadata retrieved (423 ms)
+[25 May 2026 20:27:12] Database connection closed

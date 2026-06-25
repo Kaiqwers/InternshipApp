@@ -1,0 +1,61 @@
+<wr-page>
+  <wr-content for="page-content">
+    <form>
+      <wd-input context="main/frm13/fld50" [label]="'Search' | wrLocalize" appearance="outline" (wdChange)="throwEventOf('/main/frm13/oslte74')" [clipboard]="false"></wd-input>
+    </form>
+    <wd-grid-list [loading]="valueOf('main/hinu15/updating')" orientation="column" rows="value:valueOf('main/hinu15/data')" title="main/hinu15/currentIndex">
+      <wr-content for="blank-state">
+        {{ 'No results' | wrLocalize }}
+      </wr-content>
+      <wr-content for="item">
+        <div style="min-width: 95vw; box-sizing: border-box;">
+          <wd-card *ngIf="row?.__levels?.hiulvl16?.data?.length > 0" style="width:100%;display:block;margin-bottom:16px;">
+            <wr-content for="content">
+              <wd-container elements="main/hinu15/data/{Attribute}*">
+                <wr-content for="element[_be_att6]">
+                  <h3 style="font-size:18px;font-weight:700;margin:0 0 2px 0;color:#1976d2;">
+                    {{ valueOf('.', row) }}
+                  </h3>
+                </wr-content>
+                <wr-content for="element[_be_att7]">
+                  <span style="font-size:12px;color:#888;text-transform:uppercase;letter-spacing:1px;">
+                    {{ valueOf('.', row) }}
+                  </span>
+                </wr-content>
+              </wd-container>
+              <div style="margin-top:12px; border-radius:10px;">
+                <wd-list style="margin-bottom:10px; border-radius:10px; padding:25px;" rows="value:valueOf('main/hinu15/data/hiulvl16/data', row)" infos="main/hinu15/data/hiulvl16/data/_be_att26">
+                  <wr-content for="blank-state">
+                    {{ 'No offers' | wrLocalize }}
+                  </wr-content>
+                  <wr-content for="info[_be_att26]">
+                    <div style="display:flex; align-items:center; gap:24px; width:100%; flex-wrap:wrap; padding:25px 0; min-height:56px;">
+                      <span style="font-weight:600;font-size:14px;flex:1;min-width:150px;">
+                        {{ row?._be_att26 }}
+                      </span>
+                      <span style="color:#555;font-size:13px;min-width:120px;">
+                        {{ row?._be_att28 }}
+                      </span>
+                      <span style="color:#555;font-size:13px;min-width:90px;">
+                        {{ row?._be_att29 | date:'shortDate' }}
+                      </span>
+                      <span [style.color]="row?._be_att30 === 'Open' ? '#2e7d32' : '#c62828'" style="font-size:12px;font-weight:600;text-transform:uppercase;min-width:60px;">
+                        {{ row?._be_att30 }}
+                      </span>
+                    </div>
+                  </wr-content>
+                </wd-list>
+ 
+                <div style="height:10px; width:100%;"></div>
+                <wd-button context="main/hinu15/data/oslte73" [buttonText]="'View Company Details' | wrLocalize" color="accent" style="margin-top:10px;">
+                </wd-button>
+              </div>
+            </wr-content>
+          </wd-card>
+        </div>
+      </wr-content>
+    </wd-grid-list>
+  </wr-content>
+  <wr-content for="footer-content">
+  </wr-content>
+</wr-page>

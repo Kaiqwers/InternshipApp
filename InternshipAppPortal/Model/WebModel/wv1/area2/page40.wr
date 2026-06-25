@@ -1,0 +1,16 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page40" name="Notification Page" gr:x="310" gr:y="965">
+  <ViewComponents>
+    <List id="wv1#area2#page40#lst23" gr:x="0" gr:y="0" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls12"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att15"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att16"/>
+      <SortAttributes classServiceAttribute="InternshipAppPortalDataService$att13" order="descending"/>
+      <ConditionalExpression id="wv1#area2#page40#lst23#sc40" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="wv1#area2#page40#lst23#sc40#rcond23" name="RoleCondition18" predicate="in" implied="false">
+          <AssociationRoleConditionRole classServiceRole="InternshipAppPortalDataService$role14"/>
+        </AssociationRoleCondition>
+      </ConditionalExpression>
+    </List>
+  </ViewComponents>
+</Page>

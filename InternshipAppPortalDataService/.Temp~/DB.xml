@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DBMetaData transactionLevel="Read Committed" productName="PostgreSQL" identifierQuoteString="&quot;" productVersion="17.6" driverVersion="42.7.11" driverMajorVersion="42" driverMinorVersion="7" driverName="PostgreSQL JDBC Driver">
+  <Schema name="information_schema"/>
+  <Schema name="pg_catalog"/>
+  <Schema name="public"/>
+  <Table schema="public" refreshed="true" type="TABLE" name="WR_DELETE_HISTORY" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="OID" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="OBJECT_ID" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="CLASS_ID" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="DELETED_AT" decimalDigits="6" primaryKey="false"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="admin" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="fullname" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="permissionlevel" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_toid" decimalDigits="0" primaryKey="false"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="application" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="status" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="appliedat" decimalDigits="6" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="student_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="application_review_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="internship_offer_oid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_application_application_rev" foreignColumnName="oid" foreignTableName="application_review" localColumnName="application_review_oid"/>
+    <ForeignKey foreignSchemaName="public" name="fk_application_internship_offe" foreignColumnName="oid" foreignTableName="internship_offer" localColumnName="internship_offer_oid"/>
+    <ForeignKey foreignSchemaName="public" name="fk_application_student" foreignColumnName="oid" foreignTableName="student" localColumnName="student_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="application_review" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="decision" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="notes" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="reviewedat" decimalDigits="6" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="company_oid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_application_review_company" foreignColumnName="oid" foreignTableName="company" localColumnName="company_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="company" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="name" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="industry" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="website" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="description" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_toid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_company_user" foreignColumnName="oid" foreignTableName="user" localColumnName="user_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="document" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="type" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="fileurl" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="uploadedat" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="application_oid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_document_application" foreignColumnName="oid" foreignTableName="application" localColumnName="application_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="internship_offer" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="title" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="description" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="location" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="91" indexed="unknown" notNull="false" autoIncrement="false" type="date" size="13" name="deadline" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="status" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="createdat" decimalDigits="6" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="company_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="company_toid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_internship_offer_company" foreignColumnName="oid" foreignTableName="company" localColumnName="company_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="notification" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="title" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="message" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="type" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="-7" indexed="unknown" notNull="false" autoIncrement="false" type="bool" size="1" name="isread" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="createdat" decimalDigits="6" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="application_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_toid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_notification_application" foreignColumnName="oid" foreignTableName="application" localColumnName="application_oid"/>
+    <ForeignKey foreignSchemaName="public" name="fk_notification_user" foreignColumnName="oid" foreignTableName="user" localColumnName="user_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="student" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="fullname" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="studentcode" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="degreeprogram" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="10" name="yearofstudy" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="user_toid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_student_user" foreignColumnName="oid" foreignTableName="user" localColumnName="user_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="TABLE" name="user" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="true" autoIncrement="false" type="int4" size="10" name="oid" decimalDigits="0" primaryKey="true"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="user_id" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="secret_key" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="email" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="role" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="12" indexed="unknown" notNull="false" autoIncrement="false" type="varchar" size="255" name="status" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="93" indexed="unknown" notNull="false" autoIncrement="false" type="timestamp" size="29" name="createdat" decimalDigits="6" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="admin_oid" decimalDigits="0" primaryKey="false"/>
+    <ForeignKey foreignSchemaName="public" name="fk_user_admin" foreignColumnName="oid" foreignTableName="admin" localColumnName="admin_oid"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="VIEW" name="company_view" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="s_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="t_oid" decimalDigits="0" primaryKey="false"/>
+  </Table>
+  <Table schema="public" refreshed="true" type="VIEW" name="offers_view" ignoreIndexes="false">
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="s_oid" decimalDigits="0" primaryKey="false"/>
+    <Column sqlTypeId="4" indexed="unknown" notNull="false" autoIncrement="false" type="int4" size="10" name="t_oid" decimalDigits="0" primaryKey="false"/>
+  </Table>
+</DBMetaData>

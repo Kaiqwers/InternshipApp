@@ -1,0 +1,60 @@
+<wr-page>
+  <wr-content for="page-content">
+    <div style="padding: 24px; background: #f5f7fa; min-height: 100vh;">
+      <h2 style="margin: 0 0 24px 0; font-size: 22px; font-weight: 700; color: #1a237e;">
+        {{ 'Manage Offers' | wrLocalize }}
+      </h2>
+
+      <wd-list [current]="valueOf('main/lst27/currentIndex')" infos="main/lst27/data/{Attribute}*" rows="value:valueOf('main/lst27/data')" actionsOnRight="main/lst27/data/oslte91 | main/lst27/data/oslte92">
+
+        <wr-content for="blank-state">
+          <div style="text-align:center; padding:60px; color:#888; font-size:16px;">
+            {{ 'No results' | wrLocalize }}
+          </div>
+        </wr-content>
+
+        <wr-content for="info[_be_att26]">
+          <div style="font-size:15px; font-weight:700; color:#1a237e;">
+            {{ valueOf('.', row) }}
+          </div>
+        </wr-content>
+
+        <wr-content for="info[_be_att27]">
+          <div style="font-size:13px; color:#555; margin-top:2px;">
+            {{ valueOf('.', row) }}
+          </div>
+        </wr-content>
+
+        <wr-content for="info[_be_att30]">
+          <span [ngStyle]="{
+            'display': 'inline-block',
+            'padding': '3px 10px',
+            'border-radius': '12px',
+            'font-size': '12px',
+            'font-weight': '600',
+            'margin-top': '4px',
+            'background': valueOf('.', row) === 'Open' ? '#e8f5e9' : '#ffebee',
+            'color': valueOf('.', row) === 'Open' ? '#2e7d32' : '#c62828'
+          }">
+            {{ valueOf('.', row) }}
+          </span>
+        </wr-content>
+
+        <wr-content for="info[_be_att31]">
+          <div style="font-size:12px; color:#999; margin-top:4px;">
+            {{ valueOf('.', row) | date:'wr-timestamp' }}
+          </div>
+        </wr-content>
+
+        <wr-content for="actionsOnRight[oslte91]">
+          <wd-button [buttonText]="'Close' | wrLocalize" color="warn"></wd-button>
+        </wr-content>
+
+        <wr-content for="actionsOnRight[oslte92]">
+          <wd-button [buttonText]="'Open' | wrLocalize" color="success"></wd-button>
+        </wr-content>
+
+      </wd-list>
+    </div>
+  </wr-content>
+</wr-page>

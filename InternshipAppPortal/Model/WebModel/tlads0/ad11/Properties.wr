@@ -1,0 +1,31 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad11" name="Create Offer" defaultSuccessPortDefinition="tlads0#ad11#spd13" defaultErrorPortDefinition="tlads0#ad11#epd13">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad11#ipd11" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad11#ipd11#sf34" to="tlads0#ad11#act33">
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par669" source="tlads0#ad11#ipd11#pdp67" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp72" name="company_oid - company_oid"/>
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par670" source="tlads0#ad11#ipd11#pdp68" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp73" name="deadline - deadline"/>
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par671" source="tlads0#ad11#ipd11#pdp70" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp74" name="description - description"/>
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par672" source="tlads0#ad11#ipd11#pdp72" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp71" name="location - location"/>
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par673" source="tlads0#ad11#ipd11#pdp69" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp70" name="status - status"/>
+      <ParameterBinding id="tlads0#ad11#ipd11#sf34#par674" source="tlads0#ad11#ipd11#pdp71" target="tlads0#ad11#act33.InternshipAppPortalDataService$pdp69" name="title - title"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp67" name="company_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp68" name="deadline" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp69" name="status" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp70" name="description" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp71" name="title" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad11#ipd11#pdp72" name="location" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad11#spd13" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad11#epd13" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad11#act33" gr:x="440" gr:y="140" actionServiceRes="InternshipAppPortalDataService$ada8">
+    <Events>
+      <SuccessEvent id="tlads0#ad11#act33#scce39">
+        <SuccessFlow id="tlads0#ad11#act33#scce39#sf35" to="tlads0#ad11#spd13" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad11#act33#erre42">
+        <ErrorFlow id="tlads0#ad11#act33#erre42#ef21" to="tlads0#ad11#epd13" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

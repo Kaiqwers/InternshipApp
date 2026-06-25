@@ -1,0 +1,44 @@
+<Area xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2" name="Student Area" gr:x="3130" gr:y="245" landmark="true">
+  <Action id="wv1#area2#act68" actionServiceRes="InternshipAppPortalDataService$ada7" gr:x="0" gr:y="120">
+    <Events>
+      <SuccessEvent id="wv1#area2#act68#scce77">
+        <NavigationFlow id="wv1#area2#act68#scce77#nf141" to="wv1#area2#page37#myp9">
+          <ParameterBinding id="wv1#area2#act68#scce77#nf141#par894" name="student_oid - PASSING - PASSING" sourceParameterBinding="wv1#area2#page38#frm14#oslte75#nf136#par858" passing="true"/>
+        </NavigationFlow>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area2#act68#erre81"/>
+    </Events>
+  </Action>
+  <Action id="wv1#area2#act69" definition="tlads0#ad8" gr:x="575" gr:y="270">
+    <Events>
+      <SuccessEvent id="wv1#area2#act69#scce78" definition="tlads0#ad8#spd10">
+        <NavigationFlow id="wv1#area2#act69#scce78#nf143" to="wv1#area2#page38#frm14">
+          <ParameterBinding id="wv1#area2#act69#scce78#nf143#par907" name="application_oid - application_oid" source="tlads0#ad8#spd10#pdp63" targetParameter="wv1#area2#page38#prd27"/>
+          <ParameterBinding id="wv1#area2#act69#scce78#nf143#par908" name="student_oid - PASSING - PASSING - student_oid" sourceParameterBinding="wv1#area2#page39#lst22#oslte76#nf137#par864" targetParameter="wv1#area2#page38#prd28"/>
+          <ParameterBinding id="wv1#area2#act69#scce78#nf143#par909" name="user_oid - PASSING - PASSING - PASSING" sourceParameterBinding="wv1#area2#page39#lst22#oslte76#nf137#par863" passing="true"/>
+          <ParameterBinding id="wv1#area2#act69#scce78#nf143#par910" name="user_oid - PASSING - PASSING - user_oid" sourceParameterBinding="wv1#area2#page39#lst22#oslte76#nf137#par863" targetParameter="wv1#area2#page38#prd29"/>
+        </NavigationFlow>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area2#act69#erre79" definition="tlads0#ad8#epd10">
+        <NavigationFlow id="wv1#area2#act69#erre79#nf144" to="wv1#area2#page42" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area2#act70" actionServiceRes="InternshipAppPortalDataService$ada5" gr:x="615" gr:y="530">
+    <Events>
+      <SuccessEvent id="wv1#area2#act70#scce79">
+        <NavigationFlow id="wv1#area2#act70#scce79#nf145" to="wv1#area2#page41#myp10">
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par911" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par912" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par913" name="role - PASSING - PASSING - role" sourceParameterBinding="wv1#area2#page43#frm15#oslte80#nf142#par903" targetParameter="wv1#area2#page41#prd34"/>
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par914" name="email - PASSING - PASSING - email" sourceParameterBinding="wv1#area2#page43#frm15#oslte80#nf142#par904" targetParameter="wv1#area2#page41#prd33"/>
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par915" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+          <ParameterBinding id="wv1#area2#act70#scce79#nf145#par916" name="yearOfStudy - PASSING - yearOfStudy" sourceParameterBinding="wv1#area2#page43#frm15#oslte80#nf142#par906" targetParameter="wv1#area2#page41#prd32"/>
+        </NavigationFlow>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area2#act70#erre80">
+        <NavigationFlow id="wv1#area2#act70#erre80#nf146" to="wv1#page11#msg4" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</Area>

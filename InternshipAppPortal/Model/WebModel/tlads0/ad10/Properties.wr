@@ -1,0 +1,25 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad10" name="Create Document" defaultSuccessPortDefinition="tlads0#ad10#spd12" defaultErrorPortDefinition="tlads0#ad10#epd12">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad10#ipd10" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad10#ipd10#sf32" to="tlads0#ad10#act31">
+      <ParameterBinding id="tlads0#ad10#ipd10#sf32#par648" source="tlads0#ad10#ipd10#pdp66" target="tlads0#ad10#act31.InternshipAppPortalDataService$pdp68" name="application_oid - application_oid"/>
+      <ParameterBinding id="tlads0#ad10#ipd10#sf32#par649" source="tlads0#ad10#ipd10#pdp64" target="tlads0#ad10#act31.InternshipAppPortalDataService$pdp67" name="fileUrl - fileUrl"/>
+      <ParameterBinding id="tlads0#ad10#ipd10#sf32#par650" source="tlads0#ad10#ipd10#pdp65" target="tlads0#ad10#act31.InternshipAppPortalDataService$pdp66" name="type - type"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad10#ipd10#pdp64" name="fileUrl" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad10#ipd10#pdp65" name="type" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad10#ipd10#pdp66" name="application_oid" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad10#spd12" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad10#epd12" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad10#act31" gr:x="505" gr:y="150" actionServiceRes="InternshipAppPortalDataService$ada7">
+    <Events>
+      <SuccessEvent id="tlads0#ad10#act31#scce34">
+        <SuccessFlow id="tlads0#ad10#act31#scce34#sf33" to="tlads0#ad10#spd12" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad10#act31#erre34">
+        <ErrorFlow id="tlads0#ad10#act31#erre34#ef20" to="tlads0#ad10#epd12" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

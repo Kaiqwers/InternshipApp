@@ -1,0 +1,103 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="toolbar-brand">
+        <wd-icon iconSetClass="fas" iconClass="fa-user-tie" color="tertiary"></wd-icon>
+      </wr-content>
+      <wr-content for="content-breadcrumb">
+        <wd-card style="margin-bottom: 10px;">
+          <wr-content for="content">
+            <wd-grid columnGap="10px">
+              <wd-row style="margin-bottom: 10px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Company Name' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl18/data/_be_att6') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Email' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/myp12/data/_identity__me_$email') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+              <wd-row>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Role' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/myp12/data/_be_InternshipAppPortalDataService$att45') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Status' | wrLocalize }}
+                  </p>
+                  <p style="color:green;"> {{ valueOf('main/myp12/data/_be_InternshipAppPortalDataService$att46') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+          </wr-content>
+          <wr-content for="header-actions">
+            <h1>
+              <p>
+                {{ 'Account Information' | wrLocalize }}
+              </p>
+            </h1>
+          </wr-content>
+        </wd-card>
+      </wr-content>
+      <wr-content for="content-page-title">
+        <wd-card>
+          <wr-content for="content">
+            <wd-grid columnGap="10px">
+              <wd-row style="margin-bottom: 10px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Industry' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl18/data/_be_att7') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Description' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl18/data/_be_att9') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+              <wd-row style="margin-bottom: 5px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Website' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl18/data/_be_att8') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+            <wd-grid>
+              <wd-row>
+                <wd-cell [width]="6">
+                  <wd-button [buttonText]="'Edit Profile' | wrLocalize" color="tertiary" context="main/dtl18/oslte98"></wd-button>
+                </wd-cell>
+                <wd-cell [width]="6">
+                  <wd-button context="main/dtl18/oslte99" [buttonText]="'Company\'s Offers' | wrLocalize" color="tertiary"></wd-button>
+                </wd-cell>
+                <wd-cell [width]="6">
+                  <wd-button color="tertiary" [buttonText]="'Applications' | wrLocalize" context="main/dtl18/oslte100"></wd-button>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+          </wr-content>
+          <wr-content for="header-actions">
+            <h1>
+              {{ 'Company Information' | wrLocalize }}
+            </h1>
+          </wr-content>
+        </wd-card>
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+  <wr-content for="brand">
+    <wd-icon iconText="format_align_justify"></wd-icon>
+  </wr-content>
+</wr-page>

@@ -1,0 +1,14 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#page1" name="Home" gr:x="1390" gr:y="430" protected="false">
+  <ViewComponents/>
+  <Events>
+    <OnSelectEvent id="wv1#page1#oslte19" name="On Select Event 19">
+      <NavigationFlow id="wv1#page1#oslte19#nf41" to="wv1#page15#lst2" automaticCoupling="true"/>
+    </OnSelectEvent>
+    <OnSelectEvent id="wv1#page1#oslte102" name="On Select Event 102">
+      <NavigationFlow id="wv1#page1#oslte102#nf189" to="wv1#page3" automaticCoupling="true"/>
+    </OnSelectEvent>
+    <OnSelectEvent id="wv1#page1#oslte103" name="On Select Event 103">
+      <NavigationFlow id="wv1#page1#oslte103#nf190" to="wv1#page5" automaticCoupling="true"/>
+    </OnSelectEvent>
+  </Events>
+</Page>

@@ -1,0 +1,82 @@
+<Area xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3" name="Admin Area" gr:x="-1780" gr:y="110" landmark="true">
+  <Action id="wv1#area3#act71" definition="tlads0#ad16" gr:x="440" gr:y="515">
+    <Events>
+      <SuccessEvent id="wv1#area3#act71#scce80" definition="tlads0#ad16#spd19">
+        <NavigationFlow id="wv1#area3#act71#scce80#nf157" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act71#erre83" definition="tlads0#ad16#epd18">
+        <NavigationFlow id="wv1#area3#act71#erre83#nf158" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act72" definition="tlads0#ad20" gr:x="1370" gr:y="485">
+    <Events>
+      <SuccessEvent id="wv1#area3#act72#scce81" definition="tlads0#ad20#spd23">
+        <NavigationFlow id="wv1#area3#act72#scce81#nf159" to="wv1#area3#page50" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act72#erre84" definition="tlads0#ad20#epd22">
+        <NavigationFlow id="wv1#area3#act72#erre84#nf160" to="wv1#area3#page49" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act73" definition="tlads0#ad18" gr:x="935" gr:y="580">
+    <Events>
+      <SuccessEvent id="wv1#area3#act73#scce82" definition="tlads0#ad18#spd21">
+        <NavigationFlow id="wv1#area3#act73#scce82#nf161" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act73#erre85" definition="tlads0#ad18#epd20">
+        <NavigationFlow id="wv1#area3#act73#erre85#nf162" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act74" definition="tlads0#ad17" gr:x="665" gr:y="585">
+    <Events>
+      <SuccessEvent id="wv1#area3#act74#scce83" definition="tlads0#ad17#spd20">
+        <NavigationFlow id="wv1#area3#act74#scce83#nf163" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act74#erre86" definition="tlads0#ad17#epd19">
+        <NavigationFlow id="wv1#area3#act74#erre86#nf164" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act75" definition="tlads0#ad15" gr:x="240" gr:y="510">
+    <Events>
+      <SuccessEvent id="wv1#area3#act75#scce84" definition="tlads0#ad15#spd18">
+        <NavigationFlow id="wv1#area3#act75#scce84#nf165" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act75#erre87" definition="tlads0#ad15#epd17">
+        <NavigationFlow id="wv1#area3#act75#erre87#nf166" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act76" definition="tlads0#ad21" gr:x="1715" gr:y="515">
+    <Events>
+      <SuccessEvent id="wv1#area3#act76#scce85" definition="tlads0#ad21#spd24">
+        <NavigationFlow id="wv1#area3#act76#scce85#nf167" to="wv1#area3#page50" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act76#erre88" definition="tlads0#ad21#epd23">
+        <NavigationFlow id="wv1#area3#act76#erre88#nf168" to="wv1#area3#page49" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act77" definition="tlads0#ad14" gr:x="0" gr:y="510">
+    <Events>
+      <SuccessEvent id="wv1#area3#act77#scce86" definition="tlads0#ad14#spd17">
+        <NavigationFlow id="wv1#area3#act77#scce86#nf169" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act77#erre89" definition="tlads0#ad14#epd16">
+        <NavigationFlow id="wv1#area3#act77#erre89#nf170" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area3#act78" definition="tlads0#ad19" gr:x="1190" gr:y="580">
+    <Events>
+      <SuccessEvent id="wv1#area3#act78#scce87" definition="tlads0#ad19#spd22">
+        <NavigationFlow id="wv1#area3#act78#scce87#nf171" to="wv1#area3#page46#myp11" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area3#act78#erre90" definition="tlads0#ad19#epd21">
+        <NavigationFlow id="wv1#area3#act78#erre90#nf172" to="wv1#area3#page48" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</Area>

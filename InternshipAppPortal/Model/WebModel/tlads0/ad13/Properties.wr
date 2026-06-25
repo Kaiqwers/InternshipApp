@@ -1,0 +1,73 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad13" name="Reject Application" defaultSuccessPortDefinition="tlads0#ad13#spd15" defaultErrorPortDefinition="tlads0#ad13#epd15">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad13#ipd13" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad13#ipd13#sf47" to="tlads0#ad13#act42">
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par778" source="tlads0#ad13#ipd13#pdp78" target="tlads0#ad13#act42.InternshipAppPortalDataService$pdp78" name="application_oid - application_oid"/>
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par779" source="tlads0#ad13#ipd13#pdp79" target="tlads0#ad13#act42.InternshipAppPortalDataService$pdp77" name="company_oid - company_oid"/>
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par780" source="tlads0#ad13#ipd13#pdp80" target="tlads0#ad13#act42.InternshipAppPortalDataService$pdp76" name="decision - decision"/>
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par781" source="tlads0#ad13#ipd13#pdp81" target="tlads0#ad13#act42.InternshipAppPortalDataService$pdp75" name="notes - notes"/>
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par782" source="tlads0#ad13#ipd13#pdp78" passing="true" name="application_oid - PASSING"/>
+      <ParameterBinding id="tlads0#ad13#ipd13#sf47#par783" source="tlads0#ad13#ipd13#pdp79" passing="true" name="company_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad13#ipd13#pdp78" name="application_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad13#ipd13#pdp79" name="company_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad13#ipd13#pdp80" name="decision" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad13#ipd13#pdp81" name="notes" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad13#spd15" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad13#epd15" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad13#act42" gr:x="365" gr:y="30" actionServiceRes="InternshipAppPortalDataService$ada9">
+    <Events>
+      <SuccessEvent id="tlads0#ad13#act42#scce51">
+        <SuccessFlow id="tlads0#ad13#act42#scce51#sf48" to="tlads0#ad13#act43">
+          <ParameterBinding id="tlads0#ad13#act42#scce51#sf48#par784" source="InternshipAppPortalDataService$pdp80" target="tlads0#ad13#act43.InternshipAppPortalDataService$pdp82" name="application_oid - application_oid"/>
+          <ParameterBinding id="tlads0#ad13#act42#scce51#sf48#par785" source="InternshipAppPortalDataService$pdp79" target="tlads0#ad13#act43.InternshipAppPortalDataService$pdp81" name="application_review - application_review_oid"/>
+          <ParameterBinding id="tlads0#ad13#act42#scce51#sf48#par786" sourceValue="Rejected" target="tlads0#ad13#act43.InternshipAppPortalDataService$pdp83" name="&quot;Rejected&quot; - status"/>
+          <ParameterBinding id="tlads0#ad13#act42#scce51#sf48#par789" source="InternshipAppPortalDataService$pdp80" passing="true" name="application_oid - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad13#act42#erre53">
+        <ErrorFlow id="tlads0#ad13#act42#erre53#ef28" to="tlads0#ad13#epd15" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad13#act43" gr:x="755" gr:y="30" actionServiceRes="InternshipAppPortalDataService$ada10">
+    <Events>
+      <SuccessEvent id="tlads0#ad13#act43#scce52">
+        <SuccessFlow id="tlads0#ad13#act43#scce52#sf49" to="tlads0#ad13#act44">
+          <ParameterBinding id="tlads0#ad13#act43#scce52#sf49#par787" source="InternshipAppPortalDataService$pdp92" target="tlads0#ad13#act44.InternshipAppPortalDataService$pdp93" name="application_oid - application_oid"/>
+          <ParameterBinding id="tlads0#ad13#act43#scce52#sf49#par790" source="InternshipAppPortalDataService$pdp92" passing="true" name="application_oid - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad13#act43#erre54">
+        <ErrorFlow id="tlads0#ad13#act43#erre54#ef29" to="tlads0#ad13#epd15" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad13#act44" gr:x="1070" gr:y="30" actionServiceRes="InternshipAppPortalDataService$adf6">
+    <Events>
+      <SuccessEvent id="tlads0#ad13#act44#scce53">
+        <SuccessFlow id="tlads0#ad13#act44#scce53#sf50" to="tlads0#ad13#act45">
+          <ParameterBinding id="tlads0#ad13#act44#scce53#sf50#par788" source="InternshipAppPortalDataService$pdp94" target="tlads0#ad13#act45.InternshipAppPortalDataService$pdp89" name="user_oid - user_oid"/>
+          <ParameterBinding id="tlads0#ad13#act44#scce53#sf50#par791" sourceParameterBinding="tlads0#ad13#act43#scce52#sf49#par790" target="tlads0#ad13#act45.InternshipAppPortalDataService$pdp84" name="application_oid - PASSING - application_oid"/>
+          <ParameterBinding id="tlads0#ad13#act44#scce53#sf50#par792" sourceValue="Your application was rejected" target="tlads0#ad13#act45.InternshipAppPortalDataService$pdp85" name="&quot;Your application was rejected&quot; - message"/>
+          <ParameterBinding id="tlads0#ad13#act44#scce53#sf50#par793" sourceValue="Application Rejected" target="tlads0#ad13#act45.InternshipAppPortalDataService$pdp86" name="&quot;Application Rejected&quot; - title"/>
+          <ParameterBinding id="tlads0#ad13#act44#scce53#sf50#par794" sourceValue="ApplicationResult" target="tlads0#ad13#act45.InternshipAppPortalDataService$pdp87" name="&quot;ApplicationResult&quot; - type"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad13#act44#erre55">
+        <ErrorFlow id="tlads0#ad13#act44#erre55#ef30" to="tlads0#ad13#epd15" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad13#act45" gr:x="1435" gr:y="30" actionServiceRes="InternshipAppPortalDataService$ada11">
+    <Events>
+      <SuccessEvent id="tlads0#ad13#act45#scce54">
+        <SuccessFlow id="tlads0#ad13#act45#scce54#sf51" to="tlads0#ad13#spd15" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad13#act45#erre56">
+        <ErrorFlow id="tlads0#ad13#act45#erre56#ef31" to="tlads0#ad13#epd15" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

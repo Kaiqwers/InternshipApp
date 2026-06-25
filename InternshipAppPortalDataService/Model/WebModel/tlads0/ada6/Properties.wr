@@ -1,0 +1,27 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada6" name="Create Application " defaultSuccessPortDefinition="tlads0#ada6#spd10" defaultErrorPortDefinition="tlads0#ada6#epd10">
+  <InputPortDefinition id="tlads0#ada6#ipd10" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada6#ipd10#sf39" to="tlads0#ada6#svu6">
+      <ParameterBinding id="tlads0#ada6#ipd10#sf39#par132" source="tlads0#ada6#ipd10#pdp64" target="tlads0#ada6#svu6.as20#role17.cls14#att25" name="offer_oid - Internship Offer.oid(offer)"/>
+      <ParameterBinding id="tlads0#ada6#ipd10#sf39#par133" source="tlads0#ada6#ipd10#pdp63" target="tlads0#ada6#svu6.cls16#att37" name="status - status"/>
+      <ParameterBinding id="tlads0#ada6#ipd10#sf39#par134" source="tlads0#ada6#ipd10#pdp62" target="tlads0#ada6#svu6.as12#role2.cls17#att39" name="student_oid - Student.oid(student)"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada6#ipd10#pdp62" name="student_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada6#ipd10#pdp63" name="status" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada6#ipd10#pdp64" name="offer_oid" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada6#spd10" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ada6#spd10#pdp65" name="application_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#ada6#epd10" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="410" gr:y="85" id="tlads0#ada6#svu6" action="create" dataBinding="cls16">
+      <ConditionalExpression id="tlads0#ada6#svu6#sc13" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada6#svu6#sc13#kcond7" name="KeyCondition7" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada6#svu6#sf40" to="tlads0#ada6#spd10">
+        <ParameterBinding id="tlads0#ada6#svu6#sf40#par135" source="cls16#att36Array" target="tlads0#ada6#spd10#pdp65" name="oid - application_oid"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada6#svu6#ef10" to="tlads0#ada6#epd10" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

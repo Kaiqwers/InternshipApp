@@ -1,0 +1,55 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf4" name="Get All Internship Offers" type="read" defaultSuccessPortDefinition="tlads0#adf4#spd9" defaultErrorPortDefinition="tlads0#adf4#epd9">
+  <InputPortDefinition id="tlads0#adf4#ipd9" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf4#ipd9#sf34" to="tlads0#adf4#seu5" automaticCoupling="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf4#spd9" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp52" name="company_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp53" name="createdAt" array="true" type="timestamp"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp54" name="deadline" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp55" name="description" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp56" name="location" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp57" name="offer_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp58" name="status" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp59" name="title" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp60" name="company_name" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf4#spd9#pdp61" name="company_industry" array="true" type="string"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf4#epd9" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="500" gr:y="95" id="tlads0#adf4#seu4" dataBinding="cls14" distinctAttributes="cls14#att26 cls14#att27 cls14#att28 cls14#att29 cls14#att30 cls14#att31 cls14#att52">
+      <SuccessFlow id="tlads0#adf4#seu4#sf35" to="tlads0#adf4#spd9">
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par108" source="as16#role10_cls10#att5Array" passing="true" name="company.oid - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par109" source="cls14#att52Array" passing="true" name="company_toid - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par110" source="cls14#att31Array" passing="true" name="createdAt - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par111" source="dataSize" passing="true" name="Data Size - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par112" source="cls14#att29Array" passing="true" name="deadline - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par113" source="cls14#att27Array" passing="true" name="description - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par114" source="cls14#att28Array" passing="true" name="location - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par115" source="cls14#att25Array" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par116" source="cls14#att30Array" passing="true" name="status - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par117" source="cls14#att26Array" passing="true" name="title - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par118" source="as16#role10_cls10#att5Array" target="tlads0#adf4#spd9#pdp52" name="company.oid - company_oid"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par119" source="cls14#att31Array" target="tlads0#adf4#spd9#pdp53" name="createdAt - createdAt"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par120" source="cls14#att29Array" target="tlads0#adf4#spd9#pdp54" name="deadline - deadline"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par121" source="cls14#att27Array" target="tlads0#adf4#spd9#pdp55" name="description - description"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par122" source="cls14#att28Array" target="tlads0#adf4#spd9#pdp56" name="location - location"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par123" source="cls14#att25Array" target="tlads0#adf4#spd9#pdp57" name="oid - offer_oid"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par124" source="cls14#att30Array" target="tlads0#adf4#spd9#pdp58" name="status - status"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par125" source="cls14#att26Array" target="tlads0#adf4#spd9#pdp59" name="title - title"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par129" sourceParameterBinding="tlads0#adf4#seu5#sf36#par127" target="tlads0#adf4#spd9#pdp61" name="industry - PASSING - company_industry"/>
+        <ParameterBinding id="tlads0#adf4#seu4#sf35#par130" sourceParameterBinding="tlads0#adf4#seu5#sf36#par128" target="tlads0#adf4#spd9#pdp60" name="name - PASSING - company_name"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#adf4#seu4#ef9" to="tlads0#adf4#epd9" automaticCoupling="true"/>
+      <ConditionalExpression id="tlads0#adf4#seu4#sc12" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf4#seu4#sc12#rcond5" name="RoleCondition5" predicate="in" implied="false" role="as16#role9"/>
+      </ConditionalExpression>
+    </Selector>
+    <Selector gr:x="245" gr:y="95" id="tlads0#adf4#seu5" dataBinding="cls10">
+      <SuccessFlow id="tlads0#adf4#seu5#sf36" to="tlads0#adf4#seu4">
+        <ParameterBinding id="tlads0#adf4#seu5#sf36#par126" source="cls10#att5Array" target="tlads0#adf4#seu4#sc12#rcond5.cls10#att5" name="oid - RoleCondition5 [oid]"/>
+        <ParameterBinding id="tlads0#adf4#seu5#sf36#par127" source="cls10#att7Array" passing="true" name="industry - PASSING"/>
+        <ParameterBinding id="tlads0#adf4#seu5#sf36#par128" source="cls10#att6Array" passing="true" name="name - PASSING"/>
+      </SuccessFlow>
+    </Selector>
+  </Operations>
+</ActionDefinition>

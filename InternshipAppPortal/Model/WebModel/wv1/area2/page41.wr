@@ -1,0 +1,66 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page41" name="Student Profile Page" protected="true" gr:x="155" gr:y="740">
+  <ViewComponents>
+    <Details id="wv1#area2#page41#dtl15" gr:x="0" gr:y="10">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls17"/>
+      <ConditionalExpression id="wv1#area2#page41#dtl15#sc41" defaultPolicy="fill" booleanOperator="and">
+        <AttributesCondition id="wv1#area2#page41#dtl15#sc41#acond13" name="AttCondition1" predicate="eq" booleanOperator="or" implied="false">
+          <AttributesConditionAttr classServiceAttribute="InternshipAppPortalDataService$att49"/>
+        </AttributesCondition>
+      </ConditionalExpression>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page41#dtl15#oslte77" name="On Select Event 10">
+          <NavigationFlow id="wv1#area2#page41#dtl15#oslte77#nf138" to="wv1#area2#page43#frm15">
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par865" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par866" name="oid - KeyCondition8" source="data._be_att39" target="wv1#area2#page43#frm15#sc42#kcond20._be_att39"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par867" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par868" name="degreeProgram - degreeProgram" source="data._be_att42" target="{wv1#area2#page43#frm15#fld56}value"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par869" name="fullName - fullName" source="data._be_att40" target="{wv1#area2#page43#frm15#fld53}value"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par870" name="studentCode - studentCode" source="data._be_att41" target="{wv1#area2#page43#frm15#fld54}value"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par871" name="yearOfStudy - yearOfStudy" source="data._be_att43" target="{wv1#area2#page43#frm15#fld55}value"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par872" name="degreeProgram - PASSING" source="data._be_att42" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par873" name="email - PASSING" source="wv1#page10#prd2" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par874" name="fullName - PASSING" source="data._be_att40" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par875" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par876" name="oid - PASSING" source="data._be_att39" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par877" name="role - PASSING" source="wv1#page10#prd3" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par878" name="studentCode - PASSING" source="data._be_att41" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par879" name="userToid - PASSING" source="data._be_att49" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par880" name="yearOfStudy - PASSING" source="data._be_att43" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par881" name="yearOfStudy - PASSING" source="wv1#page10#prd1" passing="true"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par882" name="oid - student_oid" source="data._be_att39" targetParameter="wv1#area2#page43#prd35"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte77#nf138#par883" name="yearOfStudy - yearOfStudy" source="data._be_att43" targetParameter="wv1#area2#page43#prd36"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area2#page41#dtl15#oslte78" name="On Select Event 29" gr:pinned="true" gr:side="1" gr:pos="1">
+          <NavigationFlow id="wv1#area2#page41#dtl15#oslte78#nf139" to="wv1#area2#page36">
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte78#nf139#par884" name="oid - student_oid" source="data._be_att39" targetParameter="wv1#area2#page36#prd26"/>
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte78#nf139#par885" name="userToid - user_oid" source="data._be_att49" targetParameter="wv1#area2#page36#prd25"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area2#page41#dtl15#oslte79" name="On Select Event 54">
+          <NavigationFlow id="wv1#area2#page41#dtl15#oslte79#nf140" to="wv1#area2#page40#lst23">
+            <ParameterBinding id="wv1#area2#page41#dtl15#oslte79#nf140#par886" name="InternshipAppPortalDataService - oid - RoleCondition18 [oid]" source="data._be_att49" target="wv1#area2#page40#lst23#sc40#rcond23._be_userOID"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att40"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att41"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att42"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att43"/>
+    </Details>
+    <MyProfile id="wv1#area2#page41#myp10" gr:x="175" gr:y="0">
+      <DataFlow id="wv1#area2#page41#myp10#df27" to="wv1#area2#page41#dtl15">
+        <ParameterBinding id="wv1#area2#page41#myp10#df27#par887" name="user_oid - PASSING - AttCondition1" source="data._be_InternshipAppPortalDataService$userOID" target="wv1#area2#page41#dtl15#sc41#acond13"/>
+        <ParameterBinding id="wv1#area2#page41#myp10#df27#par888" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+        <ParameterBinding id="wv1#area2#page41#myp10#df27#par889" name="email - email" sourceParameter="wv1#area2#page41#prd33" targetParameter="wv1#area2#page41#prd33"/>
+        <ParameterBinding id="wv1#area2#page41#myp10#df27#par890" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+        <ParameterBinding id="wv1#area2#page41#myp10#df27#par891" name="role - role" sourceParameter="wv1#area2#page41#prd34" targetParameter="wv1#area2#page41#prd34"/>
+      </DataFlow>
+    </MyProfile>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area2#page41#prd32" name="yearOfStudy" type="string"/>
+    <Parameter id="wv1#area2#page41#prd33" name="email" type="string"/>
+    <Parameter id="wv1#area2#page41#prd34" name="role" type="string"/>
+  </Parameters>
+</Page>

@@ -1,0 +1,22 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad15" name="Ban User" defaultSuccessPortDefinition="tlads0#ad15#spd18" defaultErrorPortDefinition="tlads0#ad15#epd17">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad15#ipd15" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ad15#ipd15#pdp85" name="student_oid" array="true"/>
+    <SuccessFlow id="tlads0#ad15#ipd15#sf58" to="tlads0#ad15#act52">
+      <ParameterBinding id="tlads0#ad15#ipd15#sf58#par818" sourceValue="Banned" target="tlads0#ad15#act52.InternshipAppPortalDataService$pdp98" name="&quot;Banned&quot; - status"/>
+      <ParameterBinding id="tlads0#ad15#ipd15#sf58#par819" source="tlads0#ad15#ipd15#pdp85" target="tlads0#ad15#act52.InternshipAppPortalDataService$pdp97" name="student_oid - student_oid"/>
+    </SuccessFlow>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad15#spd18" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad15#epd17" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad15#act52" gr:x="400" gr:y="80" actionServiceRes="InternshipAppPortalDataService$ada12">
+    <Events>
+      <SuccessEvent id="tlads0#ad15#act52#scce61">
+        <SuccessFlow id="tlads0#ad15#act52#scce61#sf59" to="tlads0#ad15#spd18" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad15#act52#erre62">
+        <ErrorFlow id="tlads0#ad15#act52#erre62#ef35" to="tlads0#ad15#epd17" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

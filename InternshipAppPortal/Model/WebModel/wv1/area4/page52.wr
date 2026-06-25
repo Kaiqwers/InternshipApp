@@ -1,0 +1,61 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area4#page52" name="Received Application Details Page" protected="true" gr:x="25" gr:y="825">
+  <ViewComponents>
+    <Hierarchy id="wv1#area4#page52#hinu19" gr:x="0" gr:y="0" distinct="false" levelOrder="wv1#area4#page52#hinu19#hiulvl20">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls16"/>
+      <HierarchyLevel id="wv1#area4#page52#hinu19#hiulvl20" name="Internship Offer Level" levelOrder="wv1#area4#page52#hinu19#hiulvl20#hiulvl21">
+        <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+        <HierarchyLevel id="wv1#area4#page52#hinu19#hiulvl20#hiulvl21" name="Student Level">
+          <DataBinding classServiceRes="InternshipAppPortalDataService$cls17"/>
+          <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att40"/>
+          <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att41"/>
+          <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att42"/>
+          <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att43"/>
+          <AssociationRoleChainAttribute classServiceRoleExpr="InternshipAppPortalDataService$role1.InternshipAppPortalDataService$role17"/>
+        </HierarchyLevel>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att28"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+        <AssociationRoleChainAttribute classServiceRole="InternshipAppPortalDataService$role18"/>
+      </HierarchyLevel>
+      <ConditionalExpression id="wv1#area4#page52#hinu19#sc48" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="wv1#area4#page52#hinu19#sc48#kcond22" name="KeyCondition17" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <DataFlow id="wv1#area4#page52#hinu19#df30" to="wv1#area4#page52#frm16">
+        <ParameterBinding id="wv1#area4#page52#hinu19#df30#par938" name="application_oid - PASSING" source="wv1#page24#prd23" passing="true"/>
+        <ParameterBinding id="wv1#area4#page52#hinu19#df30#par939" name="offer () - PASSING" source="data._be_role17$_be_att25" passing="true"/>
+        <ParameterBinding id="wv1#area4#page52#hinu19#df30#par940" name="student () - PASSING" source="data._be_role2$_be_att39" passing="true"/>
+        <ParameterBinding id="wv1#area4#page52#hinu19#df30#par941" name="application_oid - application_oid" sourceParameter="wv1#area4#page52#prd38" targetParameter="wv1#area4#page52#prd38"/>
+        <ParameterBinding id="wv1#area4#page52#hinu19#df30#par942" name="company_oid - company_oid" sourceParameter="wv1#area4#page52#prd39" targetParameter="wv1#area4#page52#prd39"/>
+      </DataFlow>
+    </Hierarchy>
+    <Form id="wv1#area4#page52#frm16" name="Notes Form" gr:x="250" gr:y="15">
+      <Field id="wv1#area4#page52#frm16#fld57" name="notes" type="text" modifiable="true"/>
+      <Events>
+        <OnSelectEvent id="wv1#area4#page52#frm16#oslte94" name="On Select Event 50" gr:pinned="true" gr:side="2" gr:pos="3">
+          <NavigationFlow id="wv1#area4#page52#frm16#oslte94#nf176" to="wv1#area4#act82">
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte94#nf176#par943" name="application_oid - application_oid" target="wv1#area4#act82.tlads0#ad13#ipd13#pdp78" sourceParameter="wv1#area4#page52#prd38"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte94#nf176#par944" name="company_oid - company_oid" target="wv1#area4#act82.tlads0#ad13#ipd13#pdp79" sourceParameter="wv1#area4#page52#prd39"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte94#nf176#par945" name="&quot;Rejected&quot; - decision" sourceValue="Rejected" target="wv1#area4#act82.tlads0#ad13#ipd13#pdp80"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte94#nf176#par946" name="notes - notes" source="{wv1#area4#page52#frm16#fld57}value" target="wv1#area4#act82.tlads0#ad13#ipd13#pdp81"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area4#page52#frm16#oslte95" name="On Select Event 49" gr:pinned="true" gr:side="3" gr:pos="1">
+          <NavigationFlow id="wv1#area4#page52#frm16#oslte95#nf177" to="wv1#area4#act80">
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte95#nf177#par947" name="application_oid - application_oid" target="wv1#area4#act80.tlads0#ad12#ipd12#pdp73" sourceParameter="wv1#area4#page52#prd38"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte95#nf177#par948" name="company_oid - company_oid" target="wv1#area4#act80.tlads0#ad12#ipd12#pdp74" sourceParameter="wv1#area4#page52#prd39"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte95#nf177#par949" name="&quot;Approved&quot; - decision" sourceValue="Approved" target="wv1#area4#act80.tlads0#ad12#ipd12#pdp76"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte95#nf177#par950" name="notes - notes" source="{wv1#area4#page52#frm16#fld57}value" target="wv1#area4#act80.tlads0#ad12#ipd12#pdp75"/>
+            <ParameterBinding id="wv1#area4#page52#frm16#oslte95#nf177#par951" name="student () - PASSING - student_oid" sourceParameterBinding="wv1#area4#page52#hinu19#df30#par940" target="wv1#area4#act80.tlads0#ad12#ipd12#pdp77"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area4#page52#prd38" name="application_oid" type="string"/>
+    <Parameter id="wv1#area4#page52#prd39" name="company_oid" type="string"/>
+  </Parameters>
+</Page>

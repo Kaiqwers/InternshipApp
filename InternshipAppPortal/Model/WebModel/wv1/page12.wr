@@ -1,0 +1,30 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" gr:x="1770" gr:y="820" id="wv1#page12" name="Create Company Profile">
+  <ViewComponents>
+    <Form gr:x="0" gr:y="0" id="wv1#page12#frm6" name="Company Profile Form">
+      <Field id="wv1#page12#frm6#fld21" type="string" modifiable="true" name="companyName"/>
+      <Field id="wv1#page12#frm6#fld22" type="string" modifiable="true" name="industry"/>
+      <Field id="wv1#page12#frm6#fld23" type="url" modifiable="true" name="website"/>
+      <Field id="wv1#page12#frm6#fld24" type="integer" modifiable="true" name="user_oid"/>
+      <Field id="wv1#page12#frm6#fld25" type="string" modifiable="true" name="description"/>
+      <Events>
+        <OnSelectEvent id="wv1#page12#frm6#oslte8" name="On Select Event 8" validate="true">
+          <NavigationFlow id="wv1#page12#frm6#oslte8#nf24" to="wv1#act15">
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par312" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par313" source="{wv1#page12#frm6#fld25}value" target="wv1#act15.InternshipAppPortalDataService$pdp20" name="description - description"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par314" source="{wv1#page12#frm6#fld22}value" target="wv1#act15.InternshipAppPortalDataService$pdp18" name="industry - industry"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par315" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par316" source="{wv1#page12#frm6#fld21}value" target="wv1#act15.InternshipAppPortalDataService$pdp17" name="companyName - name"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par317" source="{wv1#page12#frm6#fld24}value" target="wv1#act15.InternshipAppPortalDataService$pdp16" name="user_oid - user_oid"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par318" source="{wv1#page12#frm6#fld23}value" target="wv1#act15.InternshipAppPortalDataService$pdp19" name="website - website"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par319" source="{wv1#page12#frm6#fld21}value" passing="true" name="companyName - PASSING"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par320" source="{wv1#page12#frm6#fld25}value" passing="true" name="description - PASSING"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par321" source="{wv1#page12#frm6#fld22}value" passing="true" name="industry - PASSING"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par322" source="{wv1#page12#frm6#fld24}value" passing="true" name="user_oid - PASSING"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par324" source="{wv1#page12#frm6#fld23}value" passing="true" name="website - PASSING"/>
+            <ParameterBinding id="wv1#page12#frm6#oslte8#nf24#par350" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Form>
+  </ViewComponents>
+</Page>

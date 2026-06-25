@@ -1,0 +1,21 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada14" name="Update Offer Status" defaultSuccessPortDefinition="tlads0#ada14#spd21" defaultErrorPortDefinition="tlads0#ada14#epd21">
+  <InputPortDefinition id="tlads0#ada14#ipd21" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada14#ipd21#sf84" to="tlads0#ada14#svu14">
+      <ParameterBinding id="tlads0#ada14#ipd21#sf84#par178" source="tlads0#ada14#ipd21#pdp102" target="tlads0#ada14#svu14#sc28#kcond17.cls14#att25" name="offer_oid - KeyCondition17 [oid]"/>
+      <ParameterBinding id="tlads0#ada14#ipd21#sf84#par179" source="tlads0#ada14#ipd21#pdp101" target="tlads0#ada14#svu14.cls14#att30" name="status - status"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada14#ipd21#pdp101" name="status" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada14#ipd21#pdp102" name="offer_oid" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada14#spd21" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada14#epd21" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="400" gr:y="55" id="tlads0#ada14#svu14" action="update" dataBinding="cls14">
+      <ConditionalExpression id="tlads0#ada14#svu14#sc28" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada14#svu14#sc28#kcond17" name="KeyCondition17" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada14#svu14#sf85" to="tlads0#ada14#spd21" automaticCoupling="true"/>
+      <ErrorFlow id="tlads0#ada14#svu14#ef20" to="tlads0#ada14#epd21" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

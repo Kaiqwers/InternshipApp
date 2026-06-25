@@ -1,0 +1,32 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page39" name="Company Offer Details" protected="true" gr:x="915" gr:y="215">
+  <ViewComponents>
+    <List id="wv1#area2#page39#lst22" gr:x="0" gr:y="0" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att28"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+      <ConditionalExpression id="wv1#area2#page39#lst22#sc39" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="wv1#area2#page39#lst22#sc39#rcond22" name="RoleCondition11" predicate="in" implied="false">
+          <AssociationRoleConditionRole classServiceRole="InternshipAppPortalDataService$role10"/>
+        </AssociationRoleCondition>
+      </ConditionalExpression>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page39#lst22#oslte76" name="On Select Event 31" validate="true">
+          <NavigationFlow id="wv1#area2#page39#lst22#oslte76#nf137" to="wv1#area2#act69">
+            <ParameterBinding id="wv1#area2#page39#lst22#oslte76#nf137#par861" name="oid - offer_oid" source="data._be_att25" target="wv1#area2#act69.tlads0#ad8#ipd8#pdp62"/>
+            <ParameterBinding id="wv1#area2#page39#lst22#oslte76#nf137#par862" name="student_oid - PASSING - student_oid" target="wv1#area2#act69.tlads0#ad8#ipd8#pdp61" sourceParameter="wv1#area2#page39#prd31"/>
+            <ParameterBinding id="wv1#area2#page39#lst22#oslte76#nf137#par863" name="user_oid - PASSING - PASSING" sourceParameterBinding="wv1#area2#page36#hinu15#oslte73#nf134#par850" passing="true"/>
+            <ParameterBinding id="wv1#area2#page39#lst22#oslte76#nf137#par864" name="student_oid - PASSING - PASSING" sourceParameterBinding="wv1#area2#page36#hinu15#oslte73#nf134#par849" passing="true"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </List>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area2#page39#prd30" name="company_name" type="string"/>
+    <Parameter id="wv1#area2#page39#prd31" name="student_oid" type="string"/>
+  </Parameters>
+</Page>

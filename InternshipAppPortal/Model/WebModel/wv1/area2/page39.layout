@@ -1,0 +1,93 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="content-breadcrumb">
+        <h1> {{ valueOf('main/prd340') | wrLocalize }} </h1>
+      </wr-content>
+      <wr-content for="content"></wr-content>
+      <wr-content for="content-page-title">
+        <wd-grid-list rows="value:valueOf('main/lst22/data')">
+          <wr-content for="blank-state">
+            {{ 'No results' | wrLocalize }}
+          </wr-content>
+          <wr-content for="item">
+            <wd-card>
+              <wr-content for="content">
+                <wd-container elements="main/lst22/data/{Attribute}*" orientation="horizontal">
+                  <wr-content for="element[_be_att26]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) }}
+                      </span>
+                    </span>
+                  </wr-content>
+                  <wr-content for="element[_be_att27]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) }}
+                      </span>
+                    </span>
+                  </wr-content>
+                  <wr-content for="element[_be_att28]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) }}
+                      </span>
+                    </span>
+                  </wr-content>
+                  <wr-content for="element[_be_att29]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) | date:'wr-date' }}
+                      </span>
+                    </span>
+                  </wr-content>
+                  <wr-content for="element[_be_att30]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) }}
+                      </span>
+                    </span>
+                  </wr-content>
+                  <wr-content for="element[_be_att31]">
+                    <span>
+                      <span class="header">
+                        {{ labelOf('.') | wrLocalize }}
+                      </span>
+                      <span class="value">
+                        {{ valueOf('.', row) | date:'wr-timestamp' }}
+                      </span>
+                    </span>
+                  </wr-content>
+                </wd-container>
+              </wr-content>
+              <wr-content for="header-actions">
+                <wd-button [buttonText]="'Create Application' | wrLocalize" color="success" context="main/lst22/data/oslte76"></wd-button>
+              </wr-content>
+            </wd-card>
+          </wr-content>
+        </wd-grid-list>
+      </wr-content>
+      <wr-content for="toolbar-brand">
+        <wd-icon iconSetClass="fas" iconClass="fa-poll"></wd-icon>
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+  <wr-content for="breadcrumb"></wr-content>
+  <wr-content for="brand"></wr-content>
+</wr-page>

@@ -1,0 +1,12 @@
+<wr-page>
+  <wr-content for="page-content">
+    <form>
+    <wd-input context="main/frm18/fld62" [label]="'Title' | wrLocalize" appearance="outline"></wd-input>
+    <wd-input context="main/frm18/fld65" [label]="'Description' | wrLocalize" appearance="outline"></wd-input>
+    <wd-input context="main/frm18/fld64" [label]="'Location' | wrLocalize" appearance="outline"></wd-input>
+    <wd-datepicker context="main/frm18/fld66" [label]="'Deadline' | wrLocalize" appearance="outline"></wd-datepicker>
+    <wd-select context="main/frm18/fld63" [label]="'Status' | wrLocalize" [fieldOptions]="[{value: 'Open', label: 'Open'}, {value: 'Closed', label: 'Closed'}]" appearance="outline"></wd-select>
+    <wd-button [buttonText]="'Submit' | wrLocalize" color="success" context="main/frm18/oslte101"></wd-button>
+  </form>
+  </wr-content>
+</wr-page>

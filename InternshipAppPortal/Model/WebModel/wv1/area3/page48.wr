@@ -1,0 +1,7 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page48" name="Error Status Page" gr:x="860" gr:y="710">
+  <ViewComponents>
+    <Message id="wv1#area3#page48#msg10" name="Error" gr:x="15" gr:y="0">
+      <Message xml:space="preserve">User Status was not changed</Message>
+    </Message>
+  </ViewComponents>
+</Page>

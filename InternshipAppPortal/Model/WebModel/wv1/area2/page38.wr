@@ -1,0 +1,25 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page38" name="Attach Document Page" protected="true" gr:x="265" gr:y="0">
+  <ViewComponents>
+    <Form id="wv1#area2#page38#frm14" name="Document Form" gr:x="0" gr:y="0">
+      <Field id="wv1#area2#page38#frm14#fld51" name="type" type="string" modifiable="true"/>
+      <Field id="wv1#area2#page38#frm14#fld52" name="file_url" type="string" modifiable="true"/>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page38#frm14#oslte75" name="On Select Event 32" validate="true">
+          <NavigationFlow id="wv1#area2#page38#frm14#oslte75#nf136" to="wv1#area2#act68">
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par855" name="application_oid - application_oid" target="wv1#area2#act68.InternshipAppPortalDataService$pdp68" sourceParameter="wv1#area2#page38#prd27"/>
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par856" name="file_url - fileUrl" source="{wv1#area2#page38#frm14#fld52}value" target="wv1#area2#act68.InternshipAppPortalDataService$pdp67"/>
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par857" name="type - type" source="{wv1#area2#page38#frm14#fld51}value" target="wv1#area2#act68.InternshipAppPortalDataService$pdp66"/>
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par858" name="student_oid - PASSING" source="wv1#page18#prd17" passing="true"/>
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par859" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+            <ParameterBinding id="wv1#area2#page38#frm14#oslte75#nf136#par860" name="user_oid - PASSING" source="wv1#page18#prd19" passing="true"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area2#page38#prd27" name="application_oid" type="string"/>
+    <Parameter id="wv1#area2#page38#prd28" name="student_oid" type="string"/>
+    <Parameter id="wv1#area2#page38#prd29" name="user_oid" type="string"/>
+  </Parameters>
+</Page>

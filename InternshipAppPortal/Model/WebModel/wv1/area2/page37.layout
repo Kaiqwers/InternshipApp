@@ -1,0 +1,45 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-data-grid [current]="valueOf('main/hinu16/currentIndex')" cols="main/hinu16/data/hiulvl17/data/_be_att37 | main/hinu16/data/hiulvl17/data/_be_att38 | main/hinu16/data/{Attribute}*" [rows]="valueOf('main/hinu16/data')">
+      <wr-content for="header[_be_att26]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att26]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att27]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att27]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att29]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att29]">
+        {{ valueOf('.', row) | date:'wr-date' }}
+      </wr-content>
+      <wr-content for="header[_be_att30]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att30]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header-actions">
+        <wd-icon iconText="assessment"></wd-icon>
+      </wr-content>
+      <wr-content for="header[_be_att37]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att37]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att38]">
+        {{ labelOf('.') | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att38]">
+        {{ valueOf('.', row) | date:'wr-timestamp' }}
+      </wr-content>
+    </wd-data-grid>
+  </wr-content>
+</wr-page>

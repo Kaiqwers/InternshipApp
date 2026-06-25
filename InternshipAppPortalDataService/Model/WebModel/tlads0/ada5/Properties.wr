@@ -1,0 +1,27 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada5" name="Update Student" defaultSuccessPortDefinition="tlads0#ada5#spd8" defaultErrorPortDefinition="tlads0#ada5#epd8">
+  <InputPortDefinition id="tlads0#ada5#ipd8" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada5#ipd8#sf30" to="tlads0#ada5#svu5">
+      <ParameterBinding id="tlads0#ada5#ipd8#sf30#par103" source="tlads0#ada5#ipd8#pdp49" target="tlads0#ada5#svu5.cls17#att42" name="degreeProgram - degreeProgram"/>
+      <ParameterBinding id="tlads0#ada5#ipd8#sf30#par104" source="tlads0#ada5#ipd8#pdp47" target="tlads0#ada5#svu5.cls17#att40" name="fullName - fullName"/>
+      <ParameterBinding id="tlads0#ada5#ipd8#sf30#par105" source="tlads0#ada5#ipd8#pdp46" target="tlads0#ada5#svu5#sc11#kcond6.cls17#att39" name="student_oid - KeyCondition6 [oid]"/>
+      <ParameterBinding id="tlads0#ada5#ipd8#sf30#par106" source="tlads0#ada5#ipd8#pdp48" target="tlads0#ada5#svu5.cls17#att41" name="studentCode - studentCode"/>
+      <ParameterBinding id="tlads0#ada5#ipd8#sf30#par107" source="tlads0#ada5#ipd8#pdp50" target="tlads0#ada5#svu5.cls17#att43" name="yearOfStudy - yearOfStudy"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada5#ipd8#pdp46" name="student_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada5#ipd8#pdp47" name="fullName" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada5#ipd8#pdp48" name="studentCode" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada5#ipd8#pdp49" name="degreeProgram" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada5#ipd8#pdp50" name="yearOfStudy" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada5#spd8" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada5#epd8" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="440" gr:y="70" id="tlads0#ada5#svu5" action="update" dataBinding="cls17">
+      <ConditionalExpression id="tlads0#ada5#svu5#sc11" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada5#svu5#sc11#kcond6" name="KeyCondition6" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada5#svu5#sf31" to="tlads0#ada5#spd8" automaticCoupling="true"/>
+      <ErrorFlow id="tlads0#ada5#svu5#ef8" to="tlads0#ada5#epd8" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

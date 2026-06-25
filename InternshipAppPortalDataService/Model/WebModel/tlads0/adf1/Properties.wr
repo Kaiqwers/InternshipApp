@@ -1,0 +1,40 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf1" name="Get User" type="read" defaultSuccessPortDefinition="tlads0#adf1#spd2" defaultErrorPortDefinition="tlads0#adf1#epd2">
+  <InputPortDefinition id="tlads0#adf1#ipd2" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf1#ipd2#sf7" to="tlads0#adf1#seu1">
+      <ParameterBinding id="tlads0#adf1#ipd2#sf7#par27" source="tlads0#adf1#ipd2#pdp9" target="tlads0#adf1#seu1#sc3#acond1" name="email - AttCondition1"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#adf1#ipd2#pdp9" name="email" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf1#spd2" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp10" name="username" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp11" name="password" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp12" name="role" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp13" name="email" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp14" name="createdAt" array="true" type="timestamp"/>
+    <PortDefinitionParameter id="tlads0#adf1#spd2#pdp15" name="user_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf1#epd2" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="410" gr:y="75" id="tlads0#adf1#seu1" dataBinding="User" distinctAttributes="userOID userName User#att44 User#att45 User#att46 User#att47" distinct="false">
+      <SuccessFlow id="tlads0#adf1#seu1#sf8" to="tlads0#adf1#spd2">
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par20" source="User#att47Array" passing="true" name="createdAt - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par21" source="User#att44Array" passing="true" name="email - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par22" source="userOIDArray" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par23" source="User#att45Array" passing="true" name="role - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par24" source="secretKeyArray" passing="true" name="Secret Key - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par25" source="User#att46Array" passing="true" name="status - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par26" source="userNameArray" passing="true" name="User ID - PASSING"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par28" source="User#att47Array" target="tlads0#adf1#spd2#pdp14" name="createdAt - createdAt"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par29" source="User#att44Array" target="tlads0#adf1#spd2#pdp13" name="email - email"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par30" source="secretKeyArray" target="tlads0#adf1#spd2#pdp11" name="Secret Key - password"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par31" source="User#att45Array" target="tlads0#adf1#spd2#pdp12" name="role - role"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par32" source="userOIDArray" target="tlads0#adf1#spd2#pdp15" name="oid - user_oid"/>
+        <ParameterBinding id="tlads0#adf1#seu1#sf8#par33" source="userNameArray" target="tlads0#adf1#spd2#pdp10" name="User ID - username"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#adf1#seu1#ef2" to="tlads0#adf1#epd2" automaticCoupling="true"/>
+      <ConditionalExpression id="tlads0#adf1#seu1#sc3" defaultPolicy="fill" booleanOperator="and">
+        <AttributesCondition id="tlads0#adf1#seu1#sc3#acond1" name="AttCondition1" predicate="eq" booleanOperator="or" implied="false" attributes="User#att44"/>
+      </ConditionalExpression>
+    </Selector>
+  </Operations>
+</ActionDefinition>

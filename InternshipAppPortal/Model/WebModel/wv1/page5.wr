@@ -1,0 +1,29 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" xmlns:layout="http://www.webratio.com/2006/WebML/Layout" id="wv1#page5" name="Register Page" layout:pageTemplate="WebDefault/Default" gr:x="1665" gr:y="525">
+  <ViewComponents>
+    <Form id="wv1#page5#frm3" name="Register Account Form" gr:showAllParts="true" gr:x="0" gr:y="0">
+      <Events>
+        <OnSelectEvent id="wv1#page5#frm3#oslte4" name="On Select Event 9" validate="true">
+          <NavigationFlow id="wv1#page5#frm3#oslte4#nf10" name="Register" to="wv1#act6">
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par20" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par22" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par26" name="Country - PASSING" source="country" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par27" name="email - PASSING" source="{wv1#page5#frm3#fld7}value" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par28" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par29" name="Language - PASSING" source="language" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par30" name="role - PASSING" source="{wv1#page5#frm3#fld9}value" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par31" name="secretKey - PASSING" source="{wv1#page5#frm3#fld8}value" passing="true"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par111" source="{wv1#page5#frm3#fld7}value" target="wv1#act6.tlads0#ad4#ipd4#pdp10" name="email - email"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par112" source="{wv1#page5#frm3#fld8}value" target="wv1#act6.tlads0#ad4#ipd4#pdp11" name="secretKey - password"/>
+            <ParameterBinding id="wv1#page5#frm3#oslte4#nf10#par113" source="{wv1#page5#frm3#fld9}value" target="wv1#act6.tlads0#ad4#ipd4#pdp12" name="role - role"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <ConditionalExpression id="wv1#page5#frm3#sc2" defaultPolicy="emptyAlwaysApplied" booleanOperator="and">
+        <KeyCondition id="wv1#page5#frm3#sc2#kcond2" name="KeyCondition2" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <Field id="wv1#page5#frm3#fld7" name="email" type="string" modifiable="true"/>
+      <Field id="wv1#page5#frm3#fld8" name="secretKey" type="password" modifiable="true"/>
+      <Field id="wv1#page5#frm3#fld9" name="role" type="string" modifiable="true"/>
+    </Form>
+  </ViewComponents>
+</Page>

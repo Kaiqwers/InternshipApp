@@ -1,0 +1,16 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" gr:x="2220" gr:y="230" id="wv1#page15" name="Public Offers Page" inheritedAbstractPagesManual="true">
+  <ViewComponents>
+    <List gr:x="0" gr:y="0" id="wv1#page15#lst2" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att28"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+    </List>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#page15#prd12" name="company_name" type="string"/>
+  </Parameters>
+</Page>

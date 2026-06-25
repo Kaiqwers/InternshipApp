@@ -1,0 +1,101 @@
+<wr-page>
+  <wr-content for="page-content">
+    <div style="padding: 24px; background: #f5f7fa; min-height: 100vh;">
+      <h2 style="margin: 0 0 24px 0; font-size: 22px; font-weight: 700; color: #1a237e;">
+        Manage Companies
+      </h2>
+
+      <wd-grid-list orientation="column" rows="value:valueOf('main/hinu18/data')" title="main/hinu18/currentIndex">
+        <wr-content for="blank-state">
+          <div style="text-align:center; padding:60px; color:#888;">{{ 'No results' | wrLocalize }}</div>
+        </wr-content>
+
+        <wr-content for="item">
+          <div style="background:#fff; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.08); padding:24px; margin-bottom:20px;">
+
+            <!-- Account Information -->
+            <h3 style="font-size:15px; font-weight:700; color:#1a237e; margin:0 0 12px 0; border-bottom:2px solid #e8eaf6; padding-bottom:8px;">
+              Account Information
+            </h3>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px;">
+              <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Email</p>
+                <p style="margin:0; font-size:14px; color:#222; font-weight:500;">{{ row?._be_att44 }}</p>
+              </div>
+              <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Role</p>
+                <p style="margin:0; font-size:14px; color:#222;">{{ row?._be_att45 }}</p>
+              </div>
+              <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Status</p>
+                <p [ngStyle]="{
+                  'margin':'0',
+                  'font-size':'13px',
+                  'font-weight':'600',
+                  'color': row?._be_att46 === 'active' ? '#2e7d32' : row?._be_att46 === 'suspended' ? '#f57f17' : '#c62828'
+                }">{{ row?._be_att46 }}</p>
+              </div>
+              <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Created At</p>
+                <p style="margin:0; font-size:14px; color:#555;">{{ row?._be_att47 | date:'shortDate' }}</p>
+              </div>
+            </div>
+
+            <!-- Company Information -->
+            <h3 style="font-size:15px; font-weight:700; color:#1a237e; margin:0 0 12px 0; border-bottom:2px solid #e8eaf6; padding-bottom:8px;">
+              Company Information
+            </h3>
+            <wd-list infos="main/hinu18/data/hiulvl19/data/{Attribute}*" rows="value:valueOf('main/hinu18/data/hiulvl19/data', row)">
+              <wr-content for="blank-state">
+                <p style="color:#888; font-style:italic;">No company data</p>
+              </wr-content>
+              <wr-content for="info[_be_att6]">
+                <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                  <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Company Name</p>
+                  <p style="margin:0; font-size:14px; font-weight:600; color:#222;">{{ valueOf('.', row) }}</p>
+                </div>
+              </wr-content>
+              <wr-content for="info[_be_att7]">
+                <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                  <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Industry</p>
+                  <p style="margin:0; font-size:14px; color:#222;">{{ valueOf('.', row) }}</p>
+                </div>
+              </wr-content>
+              <wr-content for="info[_be_att8]">
+                <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                  <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Website</p>
+                  <a [href]="valueOf('.', row)" target="_blank" style="margin:0; font-size:14px; color:#3949ab; text-decoration:none;">
+                    {{ valueOf('.', row) }}
+                  </a>
+                </div>
+              </wr-content>
+              <wr-content for="info[_be_att9]">
+                <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                  <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Description</p>
+                  <p style="margin:0; font-size:14px; color:#555;">{{ valueOf('.', row) }}</p>
+                </div>
+              </wr-content>
+              <wr-content for="info[_be_att5]">
+                <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                  <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Company ID</p>
+                  <p style="margin:0; font-size:14px; color:#222;">{{ valueOf('.', row) | number:'wr-integer' }}</p>
+                </div>
+              </wr-content>
+            </wd-list>
+
+            <!-- Action Buttons -->
+            <div style="display:flex; gap:12px; margin-top:20px; padding-top:16px; border-top:1px solid #e8eaf6;">
+              <wd-button context="main/hinu18/data/oslte85" [buttonText]="'Suspend' | wrLocalize" color="warning"></wd-button>
+              <wd-button color="warn" context="main/hinu18/data/oslte86" [buttonText]="'Ban' | wrLocalize"></wd-button>
+              <wd-button context="main/hinu18/data/oslte84" [buttonText]="'Activate' | wrLocalize" color="success"></wd-button>
+            </div>
+
+          </div>
+        </wr-content>
+
+  
+      </wd-grid-list>
+
+    </div>
+  </wr-content>
+</wr-page>

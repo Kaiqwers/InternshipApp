@@ -1,0 +1,19 @@
+<wr-page>
+  <wr-content for="page-content">
+    <form>
+      <wd-input [errorMessages]="valueOf('main/frm4/errorMessages')" context="main/frm6/fld21" [label]="'Company Name' | wrLocalize" appearance="outline"></wd-input>
+      <wd-input context="main/frm6/fld22" appearance="outline" [label]="'Industry' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')"></wd-input>
+      <wd-input [label]="'Description' | wrLocalize" type="text" [min]="1950" [max]="2026" appearance="outline" [errorMessages]="valueOf('main/frm6/errorMessages')" context="main/frm6/fld25"></wd-input>
+      <wd-input [errorMessages]="valueOf('main/frm4/fld12/errorMessages')" context="main/frm6/fld23" [label]="'Website' | wrLocalize" appearance="outline" type="url"></wd-input>
+      <wd-grid>
+        <wd-row>
+          <wd-cell [width]="6"></wd-cell>
+          <wd-cell [width]="6">
+            <wd-button [buttonText]="'Create Profile' | wrLocalize" color="accent" context="main/frm6/oslte8"></wd-button>
+          </wd-cell>
+          <wd-cell [width]="6"></wd-cell>
+        </wd-row>
+      </wd-grid>
+    </form>
+  </wr-content>
+</wr-page>

@@ -1,0 +1,40 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf2" name="Get Student" type="read" defaultSuccessPortDefinition="tlads0#adf2#spd5" defaultErrorPortDefinition="tlads0#adf2#epd5">
+  <InputPortDefinition id="tlads0#adf2#ipd5" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf2#ipd5#sf19" to="tlads0#adf2#seu2">
+      <ParameterBinding id="tlads0#adf2#ipd5#sf19#par58" source="tlads0#adf2#ipd5#pdp27" target="tlads0#adf2#seu2#sc8#rcond3.userOID" name="user_oid - RoleCondition3 [oid]"/>
+      <ParameterBinding id="tlads0#adf2#ipd5#sf19#par59" source="tlads0#adf2#ipd5#pdp27" passing="true" name="user_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#adf2#ipd5#pdp27" name="user_oid" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf2#spd5" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp28" name="user_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp29" name="student_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp30" name="yearOfStudy" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp31" name="studentCode" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp32" name="fullName" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf2#spd5#pdp33" name="degreeProgram" array="true" type="string"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf2#epd5" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="385" gr:y="75" id="tlads0#adf2#seu2" dataBinding="cls17" distinctAttributes="cls17#att39 cls17#att40 cls17#att41 cls17#att42 cls17#att43">
+      <SuccessFlow id="tlads0#adf2#seu2#sf20" to="tlads0#adf2#spd5">
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par60" source="cls17#att42Array" passing="true" name="degreeProgram - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par61" source="cls17#att40Array" passing="true" name="fullName - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par62" source="cls17#att39Array" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par63" source="cls17#att41Array" passing="true" name="studentCode - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par64" sourceParameterBinding="tlads0#adf2#ipd5#sf19#par59" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par65" source="cls17#att43Array" passing="true" name="yearOfStudy - PASSING"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par66" source="cls17#att42Array" target="tlads0#adf2#spd5#pdp33" name="degreeProgram - degreeProgram"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par67" source="cls17#att40Array" target="tlads0#adf2#spd5#pdp32" name="fullName - fullName"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par68" source="cls17#att39Array" target="tlads0#adf2#spd5#pdp29" name="oid - student_oid"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par69" source="cls17#att41Array" target="tlads0#adf2#spd5#pdp31" name="studentCode - studentCode"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par70" sourceParameterBinding="tlads0#adf2#ipd5#sf19#par59" target="tlads0#adf2#spd5#pdp28" name="user_oid - PASSING - user_oid"/>
+        <ParameterBinding id="tlads0#adf2#seu2#sf20#par71" source="cls17#att43Array" target="tlads0#adf2#spd5#pdp30" name="yearOfStudy - yearOfStudy"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#adf2#seu2#ef5" to="tlads0#adf2#epd5" automaticCoupling="true"/>
+      <ConditionalExpression id="tlads0#adf2#seu2#sc8" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf2#seu2#sc8#rcond3" name="RoleCondition3" predicate="in" implied="false" role="as19#role15"/>
+      </ConditionalExpression>
+    </Selector>
+  </Operations>
+</ActionDefinition>

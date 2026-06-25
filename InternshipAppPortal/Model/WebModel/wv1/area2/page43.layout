@@ -1,0 +1,18 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-card>
+      <wr-content for="content">
+        <form>
+          <wd-input context="main/frm15/fld53" appearance="outline" [label]="'Full Name' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm15/fld56" appearance="outline" [label]="'Degree Program' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm15/fld54" appearance="outline" [label]="'Student Code' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm15/fld55" appearance="outline" [label]="'Year of Study' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-button context="main/frm15/oslte80" badgeColor="warning" [buttonText]="'Edit' | wrLocalize"></wd-button>
+        </form>
+      </wr-content>
+    </wd-card>
+  </wr-content>
+  <wr-content for="brand">
+    <wd-icon iconSetClass="fas" iconClass="fa-user-tie"></wd-icon>
+  </wr-content>
+</wr-page>

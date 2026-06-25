@@ -1,0 +1,19 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page47" name="Report Page" gr:x="135" gr:y="840">
+  <ViewComponents>
+    <List id="wv1#area3#page47#lst24" name="Users Summary" gr:x="0" gr:y="5" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$User"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att44"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att45"/>
+    </List>
+    <List id="wv1#area3#page47#lst25" name="Applications Summary" gr:x="165" gr:y="0" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls16"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att37"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att38"/>
+    </List>
+    <List id="wv1#area3#page47#lst26" gr:x="5" gr:y="130" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+    </List>
+  </ViewComponents>
+</Page>

@@ -1,0 +1,22 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad21" name="Open Offer" defaultSuccessPortDefinition="tlads0#ad21#spd24" defaultErrorPortDefinition="tlads0#ad21#epd23">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad21#ipd21" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad21#ipd21#sf70" to="tlads0#ad21#act67">
+      <ParameterBinding id="tlads0#ad21#ipd21#sf70#par842" source="tlads0#ad21#ipd21#pdp94" target="tlads0#ad21#act67.InternshipAppPortalDataService$pdp102" name="offer_oid - offer_oid"/>
+      <ParameterBinding id="tlads0#ad21#ipd21#sf70#par843" sourceValue="Open" target="tlads0#ad21#act67.InternshipAppPortalDataService$pdp101" name="&quot;Closed&quot; - status"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad21#ipd21#pdp94" name="offer_oid" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad21#spd24" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad21#epd23" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad21#act67" gr:x="460" gr:y="120" actionServiceRes="InternshipAppPortalDataService$ada14">
+    <Events>
+      <SuccessEvent id="tlads0#ad21#act67#scce76">
+        <SuccessFlow id="tlads0#ad21#act67#scce76#sf71" to="tlads0#ad21#spd24" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad21#act67#erre77">
+        <ErrorFlow id="tlads0#ad21#act67#erre77#ef41" to="tlads0#ad21#epd23" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

@@ -1,0 +1,21 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada12" name="Modify Student Status" defaultSuccessPortDefinition="tlads0#ada12#spd19" defaultErrorPortDefinition="tlads0#ada12#epd19">
+  <InputPortDefinition id="tlads0#ada12#ipd19" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada12#ipd19#sf76" to="tlads0#ada12#svu12">
+      <ParameterBinding id="tlads0#ada12#ipd19#sf76#par172" source="tlads0#ada12#ipd19#pdp97" target="tlads0#ada12#svu12#sc25#rcond10.cls17#att39" name="student_oid - RoleCondition10 [oid]"/>
+      <ParameterBinding id="tlads0#ada12#ipd19#sf76#par173" source="tlads0#ada12#ipd19#pdp98" target="tlads0#ada12#svu12.User#att46" name="status - status"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada12#ipd19#pdp97" name="student_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada12#ipd19#pdp98" name="status" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada12#spd19" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada12#epd19" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="420" gr:y="75" id="tlads0#ada12#svu12" action="update" dataBinding="User">
+      <SuccessFlow id="tlads0#ada12#svu12#sf77" to="tlads0#ada12#spd19" automaticCoupling="true"/>
+      <ErrorFlow id="tlads0#ada12#svu12#ef18" to="tlads0#ada12#epd19" automaticCoupling="true"/>
+      <ConditionalExpression id="tlads0#ada12#svu12#sc25" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#ada12#svu12#sc25#rcond10" name="RoleCondition10" predicate="in" implied="false" role="as19#role16"/>
+      </ConditionalExpression>
+    </Save>
+  </Operations>
+</ActionDefinition>

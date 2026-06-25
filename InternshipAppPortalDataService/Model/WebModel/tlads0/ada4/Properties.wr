@@ -1,0 +1,34 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada4" name="Update Company" defaultSuccessPortDefinition="tlads0#ada4#spd7" defaultErrorPortDefinition="tlads0#ada4#epd7">
+  <InputPortDefinition id="tlads0#ada4#ipd7" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada4#ipd7#sf25" to="tlads0#ada4#svu4">
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par90" source="tlads0#ada4#ipd7#pdp43" target="tlads0#ada4#svu4.cls10#att9" name="description - description"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par91" source="tlads0#ada4#ipd7#pdp42" target="tlads0#ada4#svu4.cls10#att7" name="industry - industry"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par92" source="tlads0#ada4#ipd7#pdp41" target="tlads0#ada4#svu4#sc10#kcond5.cls10#att5" name="company_oid - KeyCondition5 [oid]"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par93" source="tlads0#ada4#ipd7#pdp44" target="tlads0#ada4#svu4.cls10#att6" name="name - name"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par94" source="tlads0#ada4#ipd7#pdp45" target="tlads0#ada4#svu4.cls10#att8" name="website - website"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par95" source="tlads0#ada4#ipd7#pdp41" passing="true" name="company_oid - PASSING"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par96" source="tlads0#ada4#ipd7#pdp43" passing="true" name="description - PASSING"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par97" source="tlads0#ada4#ipd7#pdp42" passing="true" name="industry - PASSING"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par98" source="tlads0#ada4#ipd7#pdp44" passing="true" name="name - PASSING"/>
+      <ParameterBinding id="tlads0#ada4#ipd7#sf25#par99" source="tlads0#ada4#ipd7#pdp45" passing="true" name="website - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada4#ipd7#pdp41" name="company_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada4#ipd7#pdp42" name="industry" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada4#ipd7#pdp43" name="description" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada4#ipd7#pdp44" name="name" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada4#ipd7#pdp45" name="website" array="true" type="url"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada4#spd7" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada4#epd7" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="345" gr:y="20" id="tlads0#ada4#svu4" action="update" dataBinding="cls10">
+      <ConditionalExpression id="tlads0#ada4#svu4#sc10" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada4#svu4#sc10#kcond5" name="KeyCondition5" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada4#svu4#sf27" to="tlads0#ada4#spd7">
+        <ParameterBinding id="tlads0#ada4#svu4#sf27#par100" source="cls10#att5Array" passing="true" name="oid - PASSING"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada4#svu4#ef7" to="tlads0#ada4#epd7" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

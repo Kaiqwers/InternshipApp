@@ -1,0 +1,18 @@
+<wr-page>
+  <wr-content for="page-content">
+    <form [autocomplete]="labelOf('main/frm3')"></form>
+    <wd-select context="main/frm3/fld9" [fieldOptions]="[{value: 'student', label: 'Student'}, {value: 'company', label: 'Company'}]" [errorMessages]="valueOf('errorMessages')" [label]="'Role' | wrLocalize" [disableRipple]="false" appearance="outline"></wd-select>
+    <wd-input [errorMessages]="valueOf('errorMessages')" context="main/frm3/fld7" [fieldControl]="valueOf('control')" [label]="'Email' | wrLocalize" type="email" appearance="outline"></wd-input>
+    <wd-password context="main/frm3/fld8" [label]="'Password' | wrLocalize" appearance="outline"></wd-password>
+    <wd-grid>
+      <wd-row>
+        <wd-cell [width]="6"></wd-cell>
+        <wd-cell [width]="6">
+          <wd-button context="main/frm3/oslte4" color="accent" [buttonText]="'Register' | wrLocalize"></wd-button>
+        </wd-cell>
+        <wd-cell [width]="6"></wd-cell>
+      </wd-row>
+    </wd-grid>
+  </wr-content>
+
+</wr-page>

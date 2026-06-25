@@ -1,0 +1,42 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area4#page54" name="Edit Company " protected="true" gr:x="685" gr:y="305">
+  <ViewComponents>
+    <Form id="wv1#area4#page54#frm17" name="Edit Account Form" gr:x="0" gr:y="0">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls10"/>
+      <ConditionalExpression id="wv1#area4#page54#frm17#sc50" defaultPolicy="emptyAlwaysApplied" booleanOperator="and">
+        <KeyCondition id="wv1#area4#page54#frm17#sc50#kcond23" name="KeyCondition9" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <Events>
+        <OnSelectEvent id="wv1#area4#page54#frm17#oslte97" name="On Select Event 12" validate="true">
+          <NavigationFlow id="wv1#area4#page54#frm17#oslte97#nf179" to="wv1#area4#act79">
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par959" name="Key [oid] - company_oid" source="key._be_att5" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp37"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par960" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par961" name="description - description" source="{wv1#area4#page54#frm17#fld60}value" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp41"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par962" name="industry - industry" source="{wv1#area4#page54#frm17#fld59}value" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp40"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par963" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par964" name="name - PASSING - name" source="{wv1#area4#page54#frm17#fld58}value" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp39"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par965" name="website - website" source="{wv1#area4#page54#frm17#fld61}value" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp38"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par966" name="description - PASSING" source="{wv1#area4#page54#frm17#fld60}value" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par967" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par968" name="industry - PASSING" source="{wv1#area4#page54#frm17#fld59}value" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par969" name="name - PASSING" source="{wv1#area4#page54#frm17#fld58}value" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par970" name="website - PASSING" source="{wv1#area4#page54#frm17#fld61}value" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par971" name="role - PASSING - PASSING" sourceParameterBinding="wv1#area4#page55#dtl18#oslte98#nf180#par991" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par972" name="email - PASSING - PASSING" sourceParameterBinding="wv1#area4#page55#dtl18#oslte98#nf180#par990" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par973" name="Key [oid] - PASSING" source="key._be_att5" passing="true"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par974" name="email - PASSING - email" sourceParameterBinding="wv1#area4#page55#dtl18#oslte98#nf180#par990" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp49"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par975" name="role - PASSING - role" sourceParameterBinding="wv1#area4#page55#dtl18#oslte98#nf180#par991" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp48"/>
+            <ParameterBinding id="wv1#area4#page54#frm17#oslte97#nf179#par976" name="user_oid - user_oid" target="wv1#area4#act79.tlads0#ad5#ipd5#pdp47" sourceParameter="wv1#area4#page54#prd41"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <Field id="wv1#area4#page54#frm17#fld58" name="name" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page54#frm17#fld59" name="industry" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page54#frm17#fld60" name="description" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page54#frm17#fld61" name="website" type="string" modifiable="true"/>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area4#page54#prd41" name="user_oid" type="string"/>
+    <Parameter id="wv1#area4#page54#prd42" name="role" type="string"/>
+  </Parameters>
+</Page>

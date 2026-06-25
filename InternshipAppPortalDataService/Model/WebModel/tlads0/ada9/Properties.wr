@@ -1,0 +1,32 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada9" name="Create Application Review" defaultSuccessPortDefinition="tlads0#ada9#spd13" defaultErrorPortDefinition="tlads0#ada9#epd13">
+  <InputPortDefinition id="tlads0#ada9#ipd13" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada9#ipd13#sf51" to="tlads0#ada9#svu9">
+      <ParameterBinding id="tlads0#ada9#ipd13#sf51#par148" source="tlads0#ada9#ipd13#pdp78" target="tlads0#ada9#svu9.as13#role3.cls16#att36" name="application_oid - Application.oid(application)"/>
+      <ParameterBinding id="tlads0#ada9#ipd13#sf51#par149" source="tlads0#ada9#ipd13#pdp77" target="tlads0#ada9#svu9.as21#role19.cls10#att5" name="company_oid - Company.oid(company)"/>
+      <ParameterBinding id="tlads0#ada9#ipd13#sf51#par150" source="tlads0#ada9#ipd13#pdp76" target="tlads0#ada9#svu9.cls15#att33" name="decision - decision"/>
+      <ParameterBinding id="tlads0#ada9#ipd13#sf51#par151" source="tlads0#ada9#ipd13#pdp75" target="tlads0#ada9#svu9.cls15#att34" name="notes - notes"/>
+      <ParameterBinding id="tlads0#ada9#ipd13#sf51#par154" source="tlads0#ada9#ipd13#pdp78" passing="true" name="application_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada9#ipd13#pdp75" name="notes" array="true" type="text"/>
+    <PortDefinitionParameter id="tlads0#ada9#ipd13#pdp76" name="decision" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada9#ipd13#pdp77" name="company_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada9#ipd13#pdp78" name="application_oid" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada9#spd13" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ada9#spd13#pdp79" name="application_review" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada9#spd13#pdp80" name="application_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#ada9#epd13" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="395" gr:y="125" id="tlads0#ada9#svu9" action="create" dataBinding="cls15">
+      <ConditionalExpression id="tlads0#ada9#svu9#sc16" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada9#svu9#sc16#kcond10" name="KeyCondition10" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada9#svu9#sf52" to="tlads0#ada9#spd13">
+        <ParameterBinding id="tlads0#ada9#svu9#sf52#par152" target="tlads0#ada9#spd13#pdp80" name="oid - application_oid" sourceParameterBinding="tlads0#ada9#ipd13#sf51#par154"/>
+        <ParameterBinding id="tlads0#ada9#svu9#sf52#par153" source="cls15#att32Array" target="tlads0#ada9#spd13#pdp79" name="oid - application_review"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada9#svu9#ef12" to="tlads0#ada9#epd13" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

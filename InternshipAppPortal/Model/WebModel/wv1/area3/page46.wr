@@ -1,0 +1,40 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page46" name="Admin Dashboard" gr:x="435" gr:y="0">
+  <ViewComponents>
+    <Details id="wv1#area3#page46#dtl16" gr:x="0" gr:y="0">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls11"/>
+      <ConditionalExpression id="wv1#area3#page46#dtl16#sc45" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="wv1#area3#page46#dtl16#sc45#rcond24" predicate="in" implied="false">
+          <AssociationRoleConditionRole classServiceRole="InternshipAppPortalDataService$role5"/>
+        </AssociationRoleCondition>
+      </ConditionalExpression>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att11"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att12"/>
+      <Events>
+        <OnSelectEvent id="wv1#area3#page46#dtl16#oslte87" name="On Select Event 57">
+          <NavigationFlow id="wv1#area3#page46#dtl16#oslte87#nf153" to="wv1#area3#page44#hinu17">
+            <ParameterBinding id="wv1#area3#page46#dtl16#oslte87#nf153#par926" name="user - Current  oid" source="data._be_role5$_be_userOID" target="current._be_userOID"/>
+            <ParameterBinding id="wv1#area3#page46#dtl16#oslte87#nf153#par927" name="&quot;student&quot; - AttCondition10" sourceValue="student" target="wv1#area3#page44#hinu17#sc43#acond14"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page46#dtl16#oslte88" name="On Select Event 65">
+          <NavigationFlow id="wv1#area3#page46#dtl16#oslte88#nf154" to="wv1#area3#page45#hinu18">
+            <ParameterBinding id="wv1#area3#page46#dtl16#oslte88#nf154#par928" name="&quot;company&quot; - AttCondition11" sourceValue="company" target="wv1#area3#page45#hinu18#sc44#acond15"/>
+            <ParameterBinding id="wv1#area3#page46#dtl16#oslte88#nf154#par929" name="user - Current  oid" source="data._be_role5$_be_userOID" target="current._be_userOID"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page46#dtl16#oslte89" name="On Select Event 69">
+          <NavigationFlow id="wv1#area3#page46#dtl16#oslte89#nf155" to="wv1#area3#page50#lst27" automaticCoupling="true"/>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page46#dtl16#oslte90" name="On Select Event 72">
+          <NavigationFlow id="wv1#area3#page46#dtl16#oslte90#nf156" to="wv1#area3#page47" automaticCoupling="true"/>
+        </OnSelectEvent>
+      </Events>
+    </Details>
+    <MyProfile id="wv1#area3#page46#myp11" gr:x="180" gr:y="5">
+      <DataFlow id="wv1#area3#page46#myp11#df28" to="wv1#area3#page46#dtl16">
+        <ParameterBinding id="wv1#area3#page46#myp11#df28#par930" name="InternshipAppPortalDataService - oid - PASSING" source="data._be_InternshipAppPortalDataService$userOID" passing="true"/>
+        <ParameterBinding id="wv1#area3#page46#myp11#df28#par931" name="InternshipAppPortalDataService - oid - wv1#page27#dtl13#sc32#rcond19 [oid]" source="data._be_InternshipAppPortalDataService$userOID" target="wv1#area3#page46#dtl16#sc45#rcond24._be_userOID"/>
+      </DataFlow>
+    </MyProfile>
+  </ViewComponents>
+</Page>

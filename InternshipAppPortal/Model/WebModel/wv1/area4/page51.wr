@@ -1,0 +1,40 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area4#page51" name="Company Offers Page" protected="true" gr:x="360" gr:y="25">
+  <ViewComponents>
+    <List id="wv1#area4#page51#lst28" gr:x="180" gr:y="0" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att28"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+      <ConditionalExpression id="wv1#area4#page51#lst28#sc46" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="wv1#area4#page51#lst28#sc46#rcond25" name="RoleCondition15" predicate="in" implied="false">
+          <AssociationRoleConditionRole classServiceRole="InternshipAppPortalDataService$role10"/>
+        </AssociationRoleCondition>
+      </ConditionalExpression>
+    </List>
+    <Details id="wv1#area4#page51#dtl17" gr:x="0" gr:y="5">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls10"/>
+      <ConditionalExpression id="wv1#area4#page51#dtl17#sc47" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="wv1#area4#page51#dtl17#sc47#kcond21" name="KeyCondition16" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att5"/>
+      <Events>
+        <OnSelectEvent id="wv1#area4#page51#dtl17#oslte93" name="On Select Event 42">
+          <NavigationFlow id="wv1#area4#page51#dtl17#oslte93#nf175" to="wv1#area4#page56#frm18">
+            <ParameterBinding id="wv1#area4#page51#dtl17#oslte93#nf175#par934" name="oid - company_oid" source="data._be_att5" targetParameter="wv1#area4#page56#prd45"/>
+            <ParameterBinding id="wv1#area4#page51#dtl17#oslte93#nf175#par935" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <DataFlow id="wv1#area4#page51#dtl17#df29" to="wv1#area4#page51#lst28">
+        <ParameterBinding id="wv1#area4#page51#dtl17#df29#par936" name="company_oid - company_oid" sourceParameter="wv1#area4#page51#prd37" targetParameter="wv1#area4#page51#prd37"/>
+        <ParameterBinding id="wv1#area4#page51#dtl17#df29#par937" name="oid - RoleCondition15 [oid]" source="data._be_att5" target="wv1#area4#page51#lst28#sc46#rcond25._be_att5"/>
+      </DataFlow>
+    </Details>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area4#page51#prd37" name="company_oid" type="string"/>
+  </Parameters>
+</Page>

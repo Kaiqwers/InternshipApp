@@ -1,0 +1,19 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="content-breadcrumb">
+        <h1>
+          {{ 'Attach Document' | wrLocalize }}
+        </h1>
+      </wr-content>
+      
+      <wr-content for="content-page-title">
+         <form>
+        <wd-input context="main/frm14/fld52" [label]="'URL' | wrLocalize" appearance="outline"></wd-input>
+        <wd-select appearance="outline" context="main/frm14/fld51" [label]="'File Type' | wrLocalize" [fieldOptions]="[{value: '.pdf', label: 'PDF'}, {value: '.doc', label: 'Word'}, {value: '.docx', label: 'Word'}]"></wd-select>
+        <wd-button context="main/frm14/oslte75" [buttonText]="'Attach' | wrLocalize" color="success"></wd-button>
+       </form>
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+</wr-page>

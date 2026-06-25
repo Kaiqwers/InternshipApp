@@ -1,0 +1,27 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area4#page56" name="Create Offer" protected="true" gr:x="55" gr:y="0">
+  <ViewComponents>
+    <Form id="wv1#area4#page56#frm18" name="Create Offer Form" gr:x="0" gr:y="0">
+      <Field id="wv1#area4#page56#frm18#fld62" name="title" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page56#frm18#fld63" name="status" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page56#frm18#fld64" name="location" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page56#frm18#fld65" name="description" type="string" modifiable="true"/>
+      <Field id="wv1#area4#page56#frm18#fld66" name="deadline" type="date" modifiable="true"/>
+      <Events>
+        <OnSelectEvent id="wv1#area4#page56#frm18#oslte101" name="On Select Event 37" validate="true">
+          <NavigationFlow id="wv1#area4#page56#frm18#oslte101#nf186" to="wv1#area4#act81">
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1017" name="deadline - deadline" source="{wv1#area4#page56#frm18#fld66}value" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp68"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1018" name="description - description" source="{wv1#area4#page56#frm18#fld65}value" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp70"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1019" name="location - location" source="{wv1#area4#page56#frm18#fld64}value" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp72"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1020" name="status - status" source="{wv1#area4#page56#frm18#fld63}value" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp69"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1021" name="title - title" source="{wv1#area4#page56#frm18#fld62}value" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp71"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1022" name="company_oid - company_oid" target="wv1#area4#act81.tlads0#ad11#ipd11#pdp67" sourceParameter="wv1#area4#page56#prd45"/>
+            <ParameterBinding id="wv1#area4#page56#frm18#oslte101#nf186#par1023" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area4#page56#prd45" name="company_oid" type="string"/>
+  </Parameters>
+</Page>

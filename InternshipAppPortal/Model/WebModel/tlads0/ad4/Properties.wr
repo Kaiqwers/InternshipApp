@@ -1,0 +1,108 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad4" name="Register" defaultSuccessPortDefinition="tlads0#ad4#spd4" defaultErrorPortDefinition="tlads0#ad4#epd6">
+  <Operations>
+    <Register gr:x="640" gr:y="145" id="tlads0#ad4#reg1" name="Register 1" gr:showAllParts="true">
+      <SuccessFlow id="tlads0#ad4#reg1#sf8" to="tlads0#ad4#act16">
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par92" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par93" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par94" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par134" source="country" passing="true" name="Country - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par135" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par131" passing="true" name="Identity Token - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par136" source="language" passing="true" name="Language - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par137" source="password" passing="true" name="Password - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par138" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par132" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par139" source="username" passing="true" name="Username - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par140" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par133" passing="true" name="username - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#sf8#par353" target="tlads0#ad4#act16.InternshipAppPortalDataService$pdp9" name="Username - email" sourceValue="Username"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ad4#reg1#ef10" to="tlads0#ad4#act16">
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par161" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par162" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par164" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par165" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par132" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par166" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par133" passing="true" name="username - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par364" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par133" target="tlads0#ad4#act16.InternshipAppPortalDataService$pdp9" name="username - PASSING - email"/>
+        <ParameterBinding id="tlads0#ad4#reg1#ef10#par365" sourceParameterBinding="tlads0#ad4#act9#scce12#sf10#par300" passing="true" name="role - PASSING - PASSING - PASSING"/>
+      </ErrorFlow>
+    </Register>
+    <Switch gr:x="1075" gr:y="40" id="tlads0#ad4#switch2" name="Switch">
+      <Case value="company"/>
+      <Case value="student"/>
+      <SuccessFlow id="tlads0#ad4#switch2#sf16" to="tlads0#ad4#spd4" code="student">
+        <ParameterBinding id="tlads0#ad4#switch2#sf16#par302" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf16#par303" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf16#par358" sourceParameterBinding="tlads0#ad4#act16#scce21#sf18#par357" target="tlads0#ad4#spd4#pdp14" name="user_oid - PASSING - user_oid"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf16#par359" sourceParameterBinding="tlads0#ad4#act16#scce21#sf18#par357" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf16#par363" source="switch" passing="true" name="Switch - PASSING"/>
+      </SuccessFlow>
+      <SuccessFlow id="tlads0#ad4#switch2#sf17" to="tlads0#ad4#spd6" code="company">
+        <ParameterBinding id="tlads0#ad4#switch2#sf17#par305" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf17#par306" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf17#par360" sourceParameterBinding="tlads0#ad4#act16#scce21#sf18#par357" target="tlads0#ad4#spd6#pdp36" name="user_oid - PASSING - user_oid"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf17#par361" sourceParameterBinding="tlads0#ad4#act16#scce21#sf18#par357" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ad4#switch2#sf17#par362" source="switch" passing="true" name="Switch - PASSING"/>
+      </SuccessFlow>
+    </Switch>
+  </Operations>
+  <InputPortDefinition id="tlads0#ad4#ipd4" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad4#ipd4#sf7" to="tlads0#ad4#act9">
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par96" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par99" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par103" source="country" passing="true" name="Country - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par104" source="tlads0#ad4#ipd4#pdp10" passing="true" name="email - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par105" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par106" source="language" passing="true" name="Language - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par107" source="tlads0#ad4#ipd4#pdp11" passing="true" name="password - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par108" source="tlads0#ad4#ipd4#pdp12" passing="true" name="role - PASSING"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par121" source="tlads0#ad4#ipd4#pdp10" target="tlads0#ad4#act9.InternshipAppPortalDataService$pdp3" name="email - email"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par122" source="tlads0#ad4#ipd4#pdp11" target="tlads0#ad4#act9.InternshipAppPortalDataService$pdp2" name="password - password"/>
+      <ParameterBinding id="tlads0#ad4#ipd4#sf7#par123" source="tlads0#ad4#ipd4#pdp12" target="tlads0#ad4#act9.InternshipAppPortalDataService$pdp4" name="role - role"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad4#ipd4#pdp10" name="email" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad4#ipd4#pdp11" name="password" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad4#ipd4#pdp12" name="role" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad4#spd4" name="Success Student Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ad4#spd4#pdp14" name="user_oid" array="true"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#ad4#epd6" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad4#act9" gr:x="300" gr:y="200" actionServiceRes="InternshipAppPortalDataService$ada1">
+    <Events>
+      <SuccessEvent id="tlads0#ad4#act9#scce12">
+        <SuccessFlow id="tlads0#ad4#act9#scce12#sf10" to="tlads0#ad4#reg1">
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par124" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par125" source="InternshipAppPortalDataService$pdp7" target="email" name="username - Email"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par126" sourceValue="$$NULL$$" target="firstName" name="NULL - First Name"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par127" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par128" sourceValue="$$NULL$$" target="lastName" name="NULL - Last Name"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par129" target="password" name="password - Password" sourceParameterBinding="tlads0#ad4#ipd4#sf7#par107"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par130" source="InternshipAppPortalDataService$pdp7" target="username" name="username - Username"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par131" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par132" source="InternshipAppPortalDataService$pdp6" passing="true" name="user_oid - PASSING"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par133" source="InternshipAppPortalDataService$pdp7" passing="true" name="username - PASSING"/>
+          <ParameterBinding id="tlads0#ad4#act9#scce12#sf10#par300" sourceParameterBinding="tlads0#ad4#ipd4#sf7#par108" passing="true" name="role - PASSING - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad4#act9#erre12">
+        <ErrorFlow id="tlads0#ad4#act9#erre12#ef9" to="tlads0#ad4#epd6" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <SuccessPortDefinition id="tlads0#ad4#spd6" name="Success Company Port" gr:x="0" gr:y="155">
+    <PortDefinitionParameter id="tlads0#ad4#spd6#pdp36" name="user_oid" array="true"/>
+  </SuccessPortDefinition>
+  <Action id="tlads0#ad4#act16" gr:x="840" gr:y="150" actionServiceRes="InternshipAppPortalDataService$adf1">
+    <Events>
+      <SuccessEvent id="tlads0#ad4#act16#scce21">
+        <SuccessFlow id="tlads0#ad4#act16#scce21#sf18" to="tlads0#ad4#switch2">
+          <ParameterBinding id="tlads0#ad4#act16#scce21#sf18#par354" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+          <ParameterBinding id="tlads0#ad4#act16#scce21#sf18#par355" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+          <ParameterBinding id="tlads0#ad4#act16#scce21#sf18#par356" target="switch" name="role - Switch" source="InternshipAppPortalDataService$pdp12"/>
+          <ParameterBinding id="tlads0#ad4#act16#scce21#sf18#par357" source="InternshipAppPortalDataService$pdp15" passing="true" name="user_oid - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad4#act16#erre19">
+        <ErrorFlow id="tlads0#ad4#act16#erre19#ef14" to="tlads0#ad4#switch2" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

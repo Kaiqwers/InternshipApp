@@ -1,0 +1,119 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="content-page-title">
+        <p>
+          {{ 'The Internship Application Portal connects students, companies, and university administrators in one simple system. Students can browse offers, submit applications, upload documents, and track their application status.&nbsp;' | wrLocalize }}
+        </p>
+      </wr-content>
+      <wr-content for="content-breadcrumb">
+        <h1>
+          {{ 'Find and manage internship opportunities easily' | wrLocalize }}
+        </h1>
+      </wr-content>
+      <wr-content for="content">
+        <wd-grid columnGap="1">
+          <wd-row>
+            <wd-cell [width]="6">
+              <wd-button color="tertiary" [buttonText]="'Internship Offers' | wrLocalize" iconSetClass="fas" iconClass="fa-globe" context="main/oslte19"></wd-button>
+            </wd-cell>
+            <wd-cell [width]="6">
+              <wd-button [buttonText]="'Log in' | wrLocalize" color="primary" iconSetClass="fas" iconClass="fa-door-open" context="main/oslte102"></wd-button>
+            </wd-cell>
+            <wd-cell [width]="1">
+              <wd-button color="accent" [buttonText]="'Sign up' | wrLocalize" iconSetClass="fas" iconClass="fa-id-card" context="main/oslte103"></wd-button>
+            </wd-cell>
+          </wd-row>
+        </wd-grid>
+      </wr-content>
+      <wr-content for="footer">
+        <wd-grid>
+          <wd-row>
+            <wd-cell [width]="12">
+              <h1>
+                {{ 'How the portal works' | wrLocalize }}
+              </h1>
+              <p>
+                {{ ' The application simplifies the internship process from searching for offers to managing submitted applications. ' | wrLocalize }}
+              </p>
+            </wd-cell>
+          </wd-row>
+          <wd-row>
+            <wd-cell [width]="4">
+              <wd-card>
+                <wr-content for="content">
+                  <h1>
+                    {{ 'Browse Offers' | wrLocalize }}
+                  </h1>
+                  <p>
+                    {{ 'Students can view public internship offers and explore available opportunities before applying.&nbsp;' | wrLocalize }}
+                  </p>
+                  <wd-container></wd-container>
+                </wr-content>
+                <wr-content for="header-actions">
+                  <wd-icon iconSetClass="fas" iconClass="fa-search" color="accent"></wd-icon>
+                </wr-content>
+              </wd-card>
+            </wd-cell>
+            <wd-cell [width]="4">
+              <wd-card>
+                <wr-content for="content">
+                  <h1>
+                    {{ 'Apply Online' | wrLocalize }}
+                  </h1>
+                  <p>
+                    {{ 'Registered students can submit applications, upload documents, and provide required information.&nbsp;' | wrLocalize }}
+                  </p>
+                  <wd-container></wd-container>
+                </wr-content>
+                <wr-content for="header-actions">
+                  <wd-icon iconSetClass="fas" iconClass="fa-file-alt" color="success"></wd-icon>
+                </wr-content>
+              </wd-card>
+            </wd-cell>
+            <wd-cell [width]="4">
+              <wd-card>
+                <wr-content for="content">
+                  <h1>
+                    {{ 'Track Status' | wrLocalize }}
+                  </h1>
+                  <p>
+                    {{ '&nbsp;Students can monitor the progress of their applications and check whether they were accepted or rejected.&nbsp;' | wrLocalize }}
+                  </p>
+                  <wd-container></wd-container>
+                </wr-content>
+                <wr-content for="header-actions">
+                  <wd-icon iconSetClass="fas" iconClass="fa-hourglass-half" color="warning"></wd-icon>
+                </wr-content>
+              </wd-card>
+            </wd-cell>
+          </wd-row>
+          <wd-row>
+            <wd-cell>
+              <wd-container></wd-container>
+            </wd-cell>
+          </wd-row>
+          <wd-row>
+            <wd-cell [width]="12">
+              <h1>
+                {{ 'Main user roles' | wrLocalize }}
+              </h1>
+              {{ '1. Students:&nbsp; Students can register, browse internship offers, submit applications, upload documents, and track application results.&nbsp;&nbsp;' | wrLocalize }}
+            </wd-cell>
+          </wd-row>
+          <wd-row>
+            <wd-cell [width]="12">
+              {{ '2. Companies:&nbsp; Companies can create internship offers, publish them, and manage applications received from students.&nbsp;' | wrLocalize }}
+            </wd-cell>
+          </wd-row>
+          <wd-row>
+            <wd-cell [width]="12">
+              {{ '3. Admins: Administrators can manage users, offers, applications, and supervise the overall internship process.&nbsp;' | wrLocalize }}
+            </wd-cell>
+          </wd-row>
+        </wd-grid>
+      </wr-content>
+    </wd-page-layout>
+    text
+  </wr-content>
+</wr-page>

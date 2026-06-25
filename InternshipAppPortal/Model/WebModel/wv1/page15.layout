@@ -1,0 +1,75 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="content-breadcrumb">
+        <h1>
+          {{ 'Internship Offers' | wrLocalize }}
+        </h1>
+        <p>
+          {{ 'Browse available internship opportunities from registered companies.' | wrLocalize }}
+        </p>
+      </wr-content>
+      <wr-content for="content-page-title">
+        <wd-list [current]="valueOf('main/lst2/currentIndex')" rows="value:valueOf('main/lst2/data')" infos="main/lst2/data/{Attribute}*">
+  <wr-content for="blank-state">
+    <div style="text-align:center; padding:40px; color:#999; font-size:16px;">
+      {{ 'No results' | wrLocalize }}
+    </div>
+  </wr-content>
+
+  <!-- Title -->
+  <wr-content for="info[_be_att26]">
+    <div style="font-size:18px; font-weight:700; color:#1a1a1a; margin-bottom:4px;">
+      {{ valueOf('.', row) }}
+    </div>
+  </wr-content>
+
+  <!-- Description -->
+  <wr-content for="info[_be_att27]">
+    <div style="font-size:14px; color:#666; margin-bottom:8px;">
+      {{ valueOf('.', row) }}
+    </div>
+  </wr-content>
+
+  <!-- Location -->
+  <wr-content for="info[_be_att28]">
+    <div style="font-size:13px; color:#444;">
+       {{ valueOf('.', row) }}
+    </div>
+  </wr-content>
+
+  <!-- Deadline -->
+  <wr-content for="info[_be_att29]">
+    <div style="font-size:13px; color:#e65100;">
+       {{ valueOf('.', row) | date:'wr-date' }}
+    </div>
+  </wr-content>
+
+  <!-- Status -->
+  <wr-content for="info[_be_att30]">
+  <div [ngStyle]="{
+    'display': 'inline-block',
+    'padding': '2px 12px',
+    'border-radius': '12px',
+    'font-size': '12px',
+    'font-weight': '600',
+    'margin-top': '6px',
+    'background': valueOf('.', row) === 'Open' ? '#e8f5e9' : '#ffebee',
+    'color': valueOf('.', row) === 'Open' ? '#2e7d32' : '#c62828'
+  }">
+    {{ valueOf('.', row) }}
+  </div>
+</wr-content>
+
+  <!-- CreatedAt - hide it -->
+  <wr-content for="info[_be_att31]">
+    <div style="display:none;">
+      {{ valueOf('.', row) | date:'wr-timestamp' }}
+    </div>
+  </wr-content>
+
+</wd-list>
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+</wr-page>

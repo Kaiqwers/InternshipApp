@@ -1,0 +1,40 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf3" name="Get Company" type="read" defaultSuccessPortDefinition="tlads0#adf3#spd6" defaultErrorPortDefinition="tlads0#adf3#epd6">
+  <InputPortDefinition id="tlads0#adf3#ipd6" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf3#ipd6#sf23" to="tlads0#adf3#seu3">
+      <ParameterBinding id="tlads0#adf3#ipd6#sf23#par72" source="tlads0#adf3#ipd6#pdp34" target="tlads0#adf3#seu3#sc9#rcond4.userOID" name="user_oid - RoleCondition4 [oid]"/>
+      <ParameterBinding id="tlads0#adf3#ipd6#sf23#par78" source="tlads0#adf3#ipd6#pdp34" passing="true" name="user_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#adf3#ipd6#pdp34" name="user_oid" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf3#spd6" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp35" name="description" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp36" name="name" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp37" name="industry" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp38" name="website" array="true" type="url"/>
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp39" name="user_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#adf3#spd6#pdp40" name="company_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf3#epd6" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="405" gr:y="90" id="tlads0#adf3#seu3" dataBinding="cls10" distinctAttributes="cls10#att5 cls10#att6 cls10#att7 cls10#att8 cls10#att9">
+      <ConditionalExpression id="tlads0#adf3#seu3#sc9" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf3#seu3#sc9#rcond4" name="RoleCondition4" predicate="in" implied="false" role="as15#role7"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#adf3#seu3#sf24" to="tlads0#adf3#spd6">
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par73" source="cls10#att9Array" passing="true" name="description - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par74" source="cls10#att7Array" passing="true" name="industry - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par75" source="cls10#att6Array" passing="true" name="name - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par76" source="cls10#att5Array" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par77" source="cls10#att8Array" passing="true" name="website - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par79" sourceParameterBinding="tlads0#adf3#ipd6#sf23#par78" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par80" source="cls10#att9Array" target="tlads0#adf3#spd6#pdp35" name="description - description"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par81" source="cls10#att7Array" target="tlads0#adf3#spd6#pdp37" name="industry - industry"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par82" source="cls10#att6Array" target="tlads0#adf3#spd6#pdp36" name="name - name"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par83" sourceParameterBinding="tlads0#adf3#ipd6#sf23#par78" target="tlads0#adf3#spd6#pdp39" name="user_oid - PASSING - user_oid"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par84" source="cls10#att8Array" target="tlads0#adf3#spd6#pdp38" name="website - website"/>
+        <ParameterBinding id="tlads0#adf3#seu3#sf24#par85" source="cls10#att5Array" target="tlads0#adf3#spd6#pdp40" name="oid - student_oid"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#adf3#seu3#ef6" to="tlads0#adf3#epd6" automaticCoupling="true"/>
+    </Selector>
+  </Operations>
+</ActionDefinition>

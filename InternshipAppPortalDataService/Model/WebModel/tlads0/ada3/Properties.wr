@@ -1,0 +1,40 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada3" name="Create Company" defaultSuccessPortDefinition="tlads0#ada3#spd4" defaultErrorPortDefinition="tlads0#ada3#epd4">
+  <InputPortDefinition id="tlads0#ada3#ipd4" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada3#ipd4#sf13" to="tlads0#ada3#svu2">
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par34" source="tlads0#ada3#ipd4#pdp20" target="tlads0#ada3#svu2.cls10#att9" name="description - description"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par35" source="tlads0#ada3#ipd4#pdp18" target="tlads0#ada3#svu2.cls10#att7" name="industry - industry"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par36" source="tlads0#ada3#ipd4#pdp17" target="tlads0#ada3#svu2.cls10#att6" name="name - name"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par37" source="tlads0#ada3#ipd4#pdp16" target="tlads0#ada3#svu2.as15#role8.userOID" name="user_oid - User.oid(user)"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par38" source="tlads0#ada3#ipd4#pdp19" target="tlads0#ada3#svu2.cls10#att8" name="website - website"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par39" source="tlads0#ada3#ipd4#pdp16" passing="true" name="user_oid - PASSING"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par86" source="tlads0#ada3#ipd4#pdp20" passing="true" name="description - PASSING"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par87" source="tlads0#ada3#ipd4#pdp18" passing="true" name="industry - PASSING"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par88" source="tlads0#ada3#ipd4#pdp17" passing="true" name="name - PASSING"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par89" source="tlads0#ada3#ipd4#pdp19" passing="true" name="website - PASSING"/>
+      <ParameterBinding id="tlads0#ada3#ipd4#sf13#par102" source="tlads0#ada3#ipd4#pdp16" target="tlads0#ada3#svu2.cls10#att48" name="user_oid - user_toid"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada3#ipd4#pdp16" name="user_oid" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada3#ipd4#pdp17" name="name" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada3#ipd4#pdp18" name="industry" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada3#ipd4#pdp19" name="website" array="true" type="url"/>
+    <PortDefinitionParameter id="tlads0#ada3#ipd4#pdp20" name="description" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada3#spd4" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada3#epd4" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="480" gr:y="130" id="tlads0#ada3#svu2" action="create" dataBinding="cls10">
+      <ConditionalExpression id="tlads0#ada3#svu2#sc4" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada3#svu2#sc4#kcond3" name="KeyCondition3" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada3#svu2#sf14" to="tlads0#ada3#spd4">
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par40" source="cls10#att9Array" passing="true" name="description - PASSING"/>
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par41" source="cls10#att7Array" passing="true" name="industry - PASSING"/>
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par42" source="cls10#att6Array" passing="true" name="name - PASSING"/>
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par43" source="cls10#att5Array" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par44" sourceParameterBinding="tlads0#ada3#ipd4#sf13#par39" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ada3#svu2#sf14#par45" source="cls10#att8Array" passing="true" name="website - PASSING"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada3#svu2#ef3" to="tlads0#ada3#epd4" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

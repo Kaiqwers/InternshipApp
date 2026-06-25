@@ -1,0 +1,31 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf6" name="Get User from Application" type="read" defaultSuccessPortDefinition="tlads0#adf6#spd17" defaultErrorPortDefinition="tlads0#adf6#epd17">
+  <InputPortDefinition id="tlads0#adf6#ipd17" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf6#ipd17#sf67" to="tlads0#adf6#seu7">
+      <ParameterBinding id="tlads0#adf6#ipd17#sf67#par167" source="tlads0#adf6#ipd17#pdp93" target="tlads0#adf6#seu7#sc21#rcond7.cls16#att36" name="application_oid - RoleCondition7 [oid]"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#adf6#ipd17#pdp93" name="application_oid" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf6#spd17" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf6#spd17#pdp94" name="user_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf6#epd17" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="400" gr:y="115" id="tlads0#adf6#seu7" dataBinding="cls17">
+      <SuccessFlow id="tlads0#adf6#seu7#sf68" to="tlads0#adf6#seu8">
+        <ParameterBinding id="tlads0#adf6#seu7#sf68#par168" source="cls17#att39Array" target="tlads0#adf6#seu8#sc22#rcond8.cls17#att39" name="oid - RoleCondition8 [oid]"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#adf6#seu7#ef16" to="tlads0#adf6#epd17" automaticCoupling="true"/>
+      <ConditionalExpression id="tlads0#adf6#seu7#sc21" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf6#seu7#sc21#rcond7" name="RoleCondition7" predicate="in" implied="false" role="as12#role2"/>
+      </ConditionalExpression>
+    </Selector>
+    <Selector gr:x="675" gr:y="120" id="tlads0#adf6#seu8" dataBinding="User">
+      <SuccessFlow id="tlads0#adf6#seu8#sf69" to="tlads0#adf6#spd17">
+        <ParameterBinding id="tlads0#adf6#seu8#sf69#par169" source="userOIDArray" target="tlads0#adf6#spd17#pdp94" name="oid - user_oid"/>
+      </SuccessFlow>
+      <ConditionalExpression id="tlads0#adf6#seu8#sc22" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf6#seu8#sc22#rcond8" name="RoleCondition8" predicate="in" implied="false" role="as19#role16"/>
+      </ConditionalExpression>
+    </Selector>
+  </Operations>
+</ActionDefinition>

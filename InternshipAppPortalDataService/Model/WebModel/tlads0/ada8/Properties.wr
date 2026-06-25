@@ -1,0 +1,30 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada8" name="Create Offer" defaultSuccessPortDefinition="tlads0#ada8#spd12" defaultErrorPortDefinition="tlads0#ada8#epd12">
+  <InputPortDefinition id="tlads0#ada8#ipd12" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada8#ipd12#sf47" to="tlads0#ada8#svu8">
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par140" source="tlads0#ada8#ipd12#pdp72" target="tlads0#ada8#svu8.cls14#att52" name="company_oid - company_toid"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par141" source="tlads0#ada8#ipd12#pdp73" target="tlads0#ada8#svu8.cls14#att29" name="deadline - deadline"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par142" source="tlads0#ada8#ipd12#pdp74" target="tlads0#ada8#svu8.cls14#att27" name="description - description"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par144" source="tlads0#ada8#ipd12#pdp71" target="tlads0#ada8#svu8.cls14#att28" name="location - location"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par145" source="tlads0#ada8#ipd12#pdp70" target="tlads0#ada8#svu8.cls14#att30" name="status - status"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par146" source="tlads0#ada8#ipd12#pdp69" target="tlads0#ada8#svu8.cls14#att26" name="title - title"/>
+      <ParameterBinding id="tlads0#ada8#ipd12#sf47#par147" source="tlads0#ada8#ipd12#pdp72" target="tlads0#ada8#svu8.rel1#role23.cls10#att5" name="company_oid - Company.oid(InternshipOfferToCompany)"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp69" name="title" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp70" name="status" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp71" name="location" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp72" name="company_oid" array="true" type="integer"/>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp73" name="deadline" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada8#ipd12#pdp74" name="description" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada8#spd12" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada8#epd12" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="375" gr:y="80" id="tlads0#ada8#svu8" action="create" dataBinding="cls14">
+      <ConditionalExpression id="tlads0#ada8#svu8#sc15" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada8#svu8#sc15#kcond9" name="KeyCondition9" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada8#svu8#sf48" to="tlads0#ada8#spd12" automaticCoupling="true"/>
+      <ErrorFlow id="tlads0#ada8#svu8#ef11" to="tlads0#ada8#epd12" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

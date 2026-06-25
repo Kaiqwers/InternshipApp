@@ -1,0 +1,43 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-data-grid cols="main/lst28/data/{Attribute}*" [current]="valueOf('main/lst28/currentIndex')" [rows]="valueOf('main/lst28/data')">
+      <wr-content for="header[_be_att26]">
+        {{ 'Title' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att26]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att27]">
+        {{ 'Description' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att27]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att28]">
+        {{ 'Location' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att28]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att29]">
+        {{ 'Deadline' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att29]">
+        {{ valueOf('.', row) | date:'wr-date' }}
+      </wr-content>
+      <wr-content for="header[_be_att30]">
+        {{ 'Status' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att30]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att31]">
+        {{ 'Created At' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att31]">
+        {{ valueOf('.', row) | date:'wr-timestamp' }}
+      </wr-content>
+    </wd-data-grid>
+    <wd-button [buttonText]="'Create new offer' | wrLocalize" color="accent" context="main/dtl17/oslte93"></wd-button>
+  </wr-content>
+</wr-page>

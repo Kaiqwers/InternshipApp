@@ -1,0 +1,50 @@
+<Area xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area4" name="Company Area" gr:x="425" gr:y="1075" landmark="true">
+  <Action id="wv1#area4#act79" definition="tlads0#ad5" gr:x="440" gr:y="365">
+    <Events>
+      <SuccessEvent id="wv1#area4#act79#scce88" definition="tlads0#ad5#spd7">
+        <NavigationFlow id="wv1#area4#act79#scce88#nf183" to="wv1#area4#page55#myp12">
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1004" name="Country - Country" sourceImplicitParameter="country" targetImplicitParameter="country"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1005" name="email - PASSING - PASSING - email" source="tlads0#ad5#spd7#pdp51" targetParameter="wv1#area4#page55#prd43"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1006" name="Language - Language" sourceImplicitParameter="language" targetImplicitParameter="language"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1007" name="role - PASSING - PASSING - role" source="tlads0#ad5#spd7#pdp52" targetParameter="wv1#area4#page55#prd44"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1008" name="Identity Token - PASSING" source="identityToken" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1009" name="company_oid - PASSING" source="tlads0#ad5#spd7#pdp42" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1010" name="description - PASSING" source="tlads0#ad5#spd7#pdp45" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1011" name="industry - PASSING" source="tlads0#ad5#spd7#pdp46" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1012" name="name - PASSING" source="tlads0#ad5#spd7#pdp43" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1013" name="website - PASSING" source="tlads0#ad5#spd7#pdp44" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1014" name="email - PASSING" source="tlads0#ad5#spd7#pdp51" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1015" name="role - PASSING" source="tlads0#ad5#spd7#pdp52" passing="true"/>
+          <ParameterBinding id="wv1#area4#act79#scce88#nf183#par1016" name="user_oid - PASSING" source="tlads0#ad5#spd7#pdp50" passing="true"/>
+        </NavigationFlow>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area4#act79#erre91" definition="tlads0#ad5#epd7">
+        <NavigationFlow id="wv1#area4#act79#erre91#nf184" to="wv1#page11#msg4" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="wv1#area4#act80" definition="tlads0#ad12" gr:x="0" gr:y="1115">
+    <Events>
+      <SuccessEvent id="wv1#area4#act80#scce89" definition="tlads0#ad12#spd14">
+        <NavigationFlow id="wv1#area4#act80#scce89#nf185" to="wv1#area4#page55#myp12" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area4#act80#erre92" definition="tlads0#ad12#epd14"/>
+    </Events>
+  </Action>
+  <Action id="wv1#area4#act81" definition="tlads0#ad11" gr:x="230" gr:y="230">
+    <Events>
+      <SuccessEvent id="wv1#area4#act81#scce90" definition="tlads0#ad11#spd13">
+        <NavigationFlow id="wv1#area4#act81#scce90#nf187" to="wv1#area4#page55#myp12" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area4#act81#erre93" definition="tlads0#ad11#epd13"/>
+    </Events>
+  </Action>
+  <Action id="wv1#area4#act82" definition="tlads0#ad13" gr:x="270" gr:y="1110">
+    <Events>
+      <SuccessEvent id="wv1#area4#act82#scce91" definition="tlads0#ad13#spd15">
+        <NavigationFlow id="wv1#area4#act82#scce91#nf188" to="wv1#area4#page55#myp12" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="wv1#area4#act82#erre94" definition="tlads0#ad13#epd15"/>
+    </Events>
+  </Action>
+</Area>

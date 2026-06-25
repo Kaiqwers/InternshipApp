@@ -1,0 +1,107 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="toolbar-brand">
+        <wd-icon iconSetClass="fas" iconClass="fa-user-graduate" color="tertiary"></wd-icon>
+      </wr-content>
+      <wr-content for="content-breadcrumb">
+        <wd-card style="margin-bottom: 10px;">
+          <wr-content for="content">
+            <wd-grid columnGap="10px">
+              <wd-row style="margin-bottom: 10px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Full Name' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl15/data/_be_att40') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Email' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/myp10/data/_identity__me_$email') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+              <wd-row>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Role' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/myp10/data/_be_InternshipAppPortalDataService$att45') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Status' | wrLocalize }}
+                  </p>
+                  <p style="color:green;"> {{ valueOf('main/myp10/data/_be_InternshipAppPortalDataService$att46') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+          </wr-content>
+          <wr-content for="header-actions">
+            <h1>
+              <p>
+                {{ 'Account Information' | wrLocalize }}
+              </p>
+            </h1>
+          </wr-content>
+        </wd-card>
+      </wr-content>
+      <wr-content for="content-page-title">
+        <wd-card>
+          <wr-content for="content">
+            <wd-grid columnGap="10px">
+              <wd-row style="margin-bottom: 10px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Student Code' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl15/data/_be_att41') | wrLocalize }} </p>
+                </wd-cell>
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Degree Program' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl15/data/_be_att42') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+              <wd-row style="margin-bottom: 5px;">
+                <wd-cell [width]="6" style="box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); padding: 10px; border-radius: 10px;">
+                  <p>
+                    {{ 'Year of Study' | wrLocalize }}
+                  </p>
+                  <p> {{ valueOf('main/dtl15/data/_be_att43') | wrLocalize }} </p>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+            <wd-grid>
+              <wd-row>
+                <wd-cell [width]="6">
+                  <wd-button [buttonText]="'Edit Profile' | wrLocalize" color="tertiary" context="main/dtl15/oslte77"></wd-button>
+                </wd-cell>
+                <wd-cell [width]="6">
+                  <wd-button color="tertiary" [buttonText]="'Notifications' | wrLocalize" context="main/dtl15/oslte79"></wd-button>
+                </wd-cell>
+              </wd-row>
+            </wd-grid>
+          </wr-content>
+          <wr-content for="header-actions">
+            <h1>
+              {{ 'Student Information' | wrLocalize }}
+            </h1>
+          </wr-content>
+        </wd-card>
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+  <wr-content for="brand">
+    <wd-icon iconText="format_line_spacing"></wd-icon>
+  </wr-content>
+  <wr-content for="menu">
+    <wd-navigation-list itemsList="main/dtl15/oslte78" style="background-color:#9dabcf; border-radius:10px;">
+      <wr-content for="nav-item[oslte78]">
+        <wd-navigation-list-item [buttonText]="'Internship Offers' | wrLocalize" badgeColor="primary" [showLabel]="true" iconText="featured_play_list"></wd-navigation-list-item>
+      </wr-content>
+    </wd-navigation-list>
+  </wr-content>
+</wr-page>

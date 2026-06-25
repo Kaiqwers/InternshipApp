@@ -1,0 +1,77 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad12" name="Approve Application" defaultSuccessPortDefinition="tlads0#ad12#spd14" defaultErrorPortDefinition="tlads0#ad12#epd14">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad12#ipd12" gr:x="0" gr:y="10">
+    <SuccessFlow id="tlads0#ad12#ipd12#sf36" to="tlads0#ad12#act36">
+      <ParameterBinding id="tlads0#ad12#ipd12#sf36#par742" source="tlads0#ad12#ipd12#pdp73" target="tlads0#ad12#act36.InternshipAppPortalDataService$pdp78" name="application_oid - application_oid"/>
+      <ParameterBinding id="tlads0#ad12#ipd12#sf36#par743" source="tlads0#ad12#ipd12#pdp74" target="tlads0#ad12#act36.InternshipAppPortalDataService$pdp77" name="company_oid - company_oid"/>
+      <ParameterBinding id="tlads0#ad12#ipd12#sf36#par744" source="tlads0#ad12#ipd12#pdp76" target="tlads0#ad12#act36.InternshipAppPortalDataService$pdp76" name="decision - decision"/>
+      <ParameterBinding id="tlads0#ad12#ipd12#sf36#par745" source="tlads0#ad12#ipd12#pdp75" target="tlads0#ad12#act36.InternshipAppPortalDataService$pdp75" name="notes - notes"/>
+      <ParameterBinding id="tlads0#ad12#ipd12#sf36#par746" source="tlads0#ad12#ipd12#pdp77" passing="true" name="student_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad12#ipd12#pdp73" name="application_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad12#ipd12#pdp74" name="company_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad12#ipd12#pdp75" name="notes" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad12#ipd12#pdp76" name="decision" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad12#ipd12#pdp77" name="student_oid" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad12#spd14" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad12#epd14" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad12#act36" gr:x="365" gr:y="10" actionServiceRes="InternshipAppPortalDataService$ada9">
+    <Events>
+      <SuccessEvent id="tlads0#ad12#act36#scce41">
+        <SuccessFlow id="tlads0#ad12#act36#scce41#sf38" to="tlads0#ad12#act37">
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par747" source="InternshipAppPortalDataService$pdp80" target="tlads0#ad12#act37.InternshipAppPortalDataService$pdp82" name="application_oid - application_oid"/>
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par748" source="InternshipAppPortalDataService$pdp79" target="tlads0#ad12#act37.InternshipAppPortalDataService$pdp81" name="application_review - application_review_oid"/>
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par749" sourceValue="Approved" target="tlads0#ad12#act37.InternshipAppPortalDataService$pdp83" name="&quot;Approved&quot; - status"/>
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par750" sourceParameterBinding="tlads0#ad12#ipd12#sf36#par746" passing="true" name="student_oid - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par752" source="InternshipAppPortalDataService$pdp80" passing="true" name="application_oid - PASSING"/>
+          <ParameterBinding id="tlads0#ad12#act36#scce41#sf38#par753" source="InternshipAppPortalDataService$pdp79" passing="true" name="application_review - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad12#act36#erre44">
+        <ErrorFlow id="tlads0#ad12#act36#erre44#ef24" to="tlads0#ad12#epd14" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad12#act37" gr:x="715" gr:y="5" actionServiceRes="InternshipAppPortalDataService$ada10">
+    <Events>
+      <ErrorEvent id="tlads0#ad12#act37#erre48">
+        <ErrorFlow id="tlads0#ad12#act37#erre48#ef25" to="tlads0#ad12#epd14" automaticCoupling="true"/>
+      </ErrorEvent>
+      <SuccessEvent id="tlads0#ad12#act37#scce49">
+        <SuccessFlow id="tlads0#ad12#act37#scce49#sf45" to="tlads0#ad12#act41">
+          <ParameterBinding id="tlads0#ad12#act37#scce49#sf45#par769" source="InternshipAppPortalDataService$pdp92" target="tlads0#ad12#act41.InternshipAppPortalDataService$pdp93" name="application_oid - application_oid"/>
+          <ParameterBinding id="tlads0#ad12#act37#scce49#sf45#par770" sourceParameterBinding="tlads0#ad12#act36#scce41#sf38#par753" passing="true" name="application_review - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad12#act37#scce49#sf45#par771" sourceParameterBinding="tlads0#ad12#act36#scce41#sf38#par750" passing="true" name="student_oid - PASSING - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad12#act37#scce49#sf45#par776" source="InternshipAppPortalDataService$pdp92" passing="true" name="application_oid - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad12#act38" gr:x="1350" gr:y="0" actionServiceRes="InternshipAppPortalDataService$ada11">
+    <Events>
+      <SuccessEvent id="tlads0#ad12#act38#scce43">
+        <SuccessFlow id="tlads0#ad12#act38#scce43#sf42" to="tlads0#ad12#spd14" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad12#act38#erre46">
+        <ErrorFlow id="tlads0#ad12#act38#erre46#ef22" to="tlads0#ad12#epd14" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+  <Action id="tlads0#ad12#act41" gr:x="1035" gr:y="5" actionServiceRes="InternshipAppPortalDataService$adf6">
+    <Events>
+      <SuccessEvent id="tlads0#ad12#act41#scce50">
+        <SuccessFlow id="tlads0#ad12#act41#scce50#sf46" to="tlads0#ad12#act38">
+          <ParameterBinding id="tlads0#ad12#act41#scce50#sf46#par772" sourceValue="Your application was approved" target="tlads0#ad12#act38.InternshipAppPortalDataService$pdp85" name="&quot;Your application was approved&quot; - message"/>
+          <ParameterBinding id="tlads0#ad12#act41#scce50#sf46#par773" sourceValue="Application approved" target="tlads0#ad12#act38.InternshipAppPortalDataService$pdp86" name="&quot;Application approved&quot; - title"/>
+          <ParameterBinding id="tlads0#ad12#act41#scce50#sf46#par774" sourceValue="Application Result" target="tlads0#ad12#act38.InternshipAppPortalDataService$pdp87" name="&quot;Application Result&quot; - type"/>
+          <ParameterBinding id="tlads0#ad12#act41#scce50#sf46#par775" source="InternshipAppPortalDataService$pdp94" target="tlads0#ad12#act38.InternshipAppPortalDataService$pdp89" name="user_oid - user_oid"/>
+          <ParameterBinding id="tlads0#ad12#act41#scce50#sf46#par777" sourceParameterBinding="tlads0#ad12#act37#scce49#sf45#par776" target="tlads0#ad12#act38.InternshipAppPortalDataService$pdp84" name="application_oid - PASSING - application_oid"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad12#act41#erre52">
+        <ErrorFlow id="tlads0#ad12#act41#erre52#ef27" to="tlads0#ad12#epd14" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

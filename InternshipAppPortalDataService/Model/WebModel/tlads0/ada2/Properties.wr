@@ -1,0 +1,36 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ada2" name="Create Student" defaultSuccessPortDefinition="tlads0#ada2#spd3" defaultErrorPortDefinition="tlads0#ada2#epd3">
+  <InputPortDefinition id="tlads0#ada2#ipd3" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ada2#ipd3#sf15" to="tlads0#ada2#svu3">
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par46" source="tlads0#ada2#ipd3#pdp25" target="tlads0#ada2#svu3.cls17#att42" name="degreeProgram - degreeProgram"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par47" source="tlads0#ada2#ipd3#pdp23" target="tlads0#ada2#svu3.cls17#att40" name="fullName - fullName"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par48" source="tlads0#ada2#ipd3#pdp24" target="tlads0#ada2#svu3.cls17#att41" name="studentCode - studentCode"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par49" source="tlads0#ada2#ipd3#pdp22" target="tlads0#ada2#svu3.as19#role16.userOID" name="user_oid - User.oid(user)"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par50" source="tlads0#ada2#ipd3#pdp26" target="tlads0#ada2#svu3.cls17#att43" name="yearOfStudy - yearOfStudy"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par51" source="tlads0#ada2#ipd3#pdp22" passing="true" name="user_oid - PASSING"/>
+      <ParameterBinding id="tlads0#ada2#ipd3#sf15#par101" source="tlads0#ada2#ipd3#pdp22" target="tlads0#ada2#svu3.cls17#att49" name="user_oid - user_toid"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ada2#ipd3#pdp22" name="user_oid" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada2#ipd3#pdp23" name="fullName" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada2#ipd3#pdp24" name="studentCode" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada2#ipd3#pdp25" name="degreeProgram" array="true" type="string"/>
+    <PortDefinitionParameter id="tlads0#ada2#ipd3#pdp26" name="yearOfStudy" array="true" type="string"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ada2#spd3" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ada2#epd3" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Save gr:x="390" gr:y="90" id="tlads0#ada2#svu3" action="create" dataBinding="cls17">
+      <ConditionalExpression id="tlads0#ada2#svu3#sc5" defaultPolicy="fill" booleanOperator="and">
+        <KeyCondition id="tlads0#ada2#svu3#sc5#kcond4" name="KeyCondition4" predicate="in" implied="false"/>
+      </ConditionalExpression>
+      <SuccessFlow id="tlads0#ada2#svu3#sf16" to="tlads0#ada2#spd3">
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par52" source="cls17#att42Array" passing="true" name="degreeProgram - PASSING"/>
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par53" source="cls17#att40Array" passing="true" name="fullName - PASSING"/>
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par54" source="cls17#att39Array" passing="true" name="oid - PASSING"/>
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par55" source="cls17#att41Array" passing="true" name="studentCode - PASSING"/>
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par56" sourceParameterBinding="tlads0#ada2#ipd3#sf15#par51" passing="true" name="user_oid - PASSING - PASSING"/>
+        <ParameterBinding id="tlads0#ada2#svu3#sf16#par57" source="cls17#att43Array" passing="true" name="yearOfStudy - PASSING"/>
+      </SuccessFlow>
+      <ErrorFlow id="tlads0#ada2#svu3#ef4" to="tlads0#ada2#epd3" automaticCoupling="true"/>
+    </Save>
+  </Operations>
+</ActionDefinition>

@@ -1,0 +1,23 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#adf7" name="Get Admin" type="read" defaultSuccessPortDefinition="tlads0#adf7#spd18" defaultErrorPortDefinition="tlads0#adf7#epd18">
+  <InputPortDefinition id="tlads0#adf7#ipd18" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#adf7#ipd18#sf72" to="tlads0#adf7#seu9">
+      <ParameterBinding id="tlads0#adf7#ipd18#sf72#par170" source="tlads0#adf7#ipd18#pdp95" target="tlads0#adf7#seu9#sc23#rcond9.userOID" name="user_oid - RoleCondition9 [oid]"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#adf7#ipd18#pdp95" name="user_oid" array="true" type="integer"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#adf7#spd18" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#adf7#spd18#pdp96" name="admin_oid" array="true" type="integer"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#adf7#epd18" name="Error Port" gr:x="0" gr:y="300"/>
+  <Operations>
+    <Selector gr:x="420" gr:y="60" id="tlads0#adf7#seu9" dataBinding="cls11">
+      <SuccessFlow id="tlads0#adf7#seu9#sf73" to="tlads0#adf7#spd18">
+        <ParameterBinding id="tlads0#adf7#seu9#sf73#par171" source="cls11#att10Array" target="tlads0#adf7#spd18#pdp96" name="oid - admin_oid"/>
+      </SuccessFlow>
+      <ConditionalExpression id="tlads0#adf7#seu9#sc23" defaultPolicy="fill" booleanOperator="and">
+        <AssociationRoleCondition id="tlads0#adf7#seu9#sc23#rcond9" name="RoleCondition9" predicate="in" implied="false" role="as14#role6"/>
+      </ConditionalExpression>
+      <ErrorFlow id="tlads0#adf7#seu9#ef17" to="tlads0#adf7#epd18" automaticCoupling="true"/>
+    </Selector>
+  </Operations>
+</ActionDefinition>

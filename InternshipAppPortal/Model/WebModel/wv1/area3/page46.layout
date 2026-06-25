@@ -1,0 +1,69 @@
+<wr-page>
+  <wr-content for="page-content">
+    <div style="padding: 24px; background: #f5f7fa; min-height: 100vh;">
+
+      <div style="background:#fff; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.08); padding:32px; margin-bottom:32px; display:flex; align-items:center; gap:24px;">
+        <div style="background:#e8eaf6; border-radius:50%; width:72px; height:72px; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+          <wd-icon iconSetClass="fas" iconClass="fa-user-alt"></wd-icon>
+        </div>
+        <div>
+          <p style="margin:0 0 4px 0; font-size:22px; font-weight:700; color:#1a237e;">
+            {{ valueOf('main/myp11/data/_be_InternshipAppPortalDataService$att44') | wrLocalize }}
+          </p>
+          <span style="display:inline-block;
+            background:#e8eaf6;
+            color:#3949ab;
+            font-size:12px;
+            font-weight:600;
+            padding:4px 12px;
+            border-radius:12px;
+            text-transform:uppercase;
+            letter-spacing:1px;">
+            {{ valueOf('main/dtl16/data/_be_att12') | wrLocalize }}
+          </span>
+        </div>
+      </div>
+
+      <!-- Dashboard Title -->
+      <h2 style="margin:0 0 20px 0; font-size:18px; font-weight:700; color:#1a237e;">
+        Admin Dashboard
+      </h2>
+
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+
+        <div style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(0,0,0,0.07); padding:24px; display:flex; flex-direction:column; align-items:flex-start; gap:12px;">
+          <div style="background:#e8f5e9; border-radius:10px; width:44px; height:44px; display:flex; align-items:center; justify-content:center; font-size:22px;">
+            <wd-icon iconSetClass="fas" iconClass="fa-user-graduate"></wd-icon>
+          </div>
+          <p style="margin:0; font-size:14px; color:#555;">View and manage all registered students</p>
+          <wd-button context="main/dtl16/oslte87" [buttonText]="'Manage Students' | wrLocalize" color="accent"></wd-button>
+        </div>
+
+        <div style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(0,0,0,0.07); padding:24px; display:flex; flex-direction:column; align-items:flex-start; gap:12px;">
+          <div style="background:#e3f2fd; border-radius:10px; width:44px; height:44px; display:flex; align-items:center; justify-content:center; font-size:22px;">
+            <wd-icon iconSetClass="fas" iconClass="fa-user-tie"></wd-icon>
+          </div>
+          <p style="margin:0; font-size:14px; color:#555;">View and manage all registered companies</p>
+          <wd-button context="main/dtl16/oslte88" [buttonText]="'Manage Companies' | wrLocalize" color="accent"></wd-button>
+        </div>
+
+        <div style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(0,0,0,0.07); padding:24px; display:flex; flex-direction:column; align-items:flex-start; gap:12px;">
+          <div style="background:#fff8e1; border-radius:10px; width:44px; height:44px; display:flex; align-items:center; justify-content:center; font-size:22px;">
+            <wd-icon iconSetClass="fas" iconClass="fa-book-open"></wd-icon>
+          </div>
+          <p style="margin:0; font-size:14px; color:#555;">Review and control all internship offers</p>
+          <wd-button context="main/dtl16/oslte89" [buttonText]="'Manage Offers' | wrLocalize" color="accent"></wd-button>
+        </div>
+
+        <div style="background:#fff; border-radius:14px; box-shadow:0 2px 12px rgba(0,0,0,0.07); padding:24px; display:flex; flex-direction:column; align-items:flex-start; gap:12px;">
+          <div style="background:#fce4ec; border-radius:10px; width:44px; height:44px; display:flex; align-items:center; justify-content:center; font-size:22px;">
+            <wd-icon iconSetClass="fas" iconClass="fa-address-card"></wd-icon>
+          </div>
+          <p style="margin:0; font-size:14px; color:#555;">Generate and view platform reports</p>
+          <wd-button [buttonText]="'Report' | wrLocalize" context="main/dtl16/oslte90" color="accent"></wd-button>
+        </div>
+
+      </div>
+    </div>
+  </wr-content>
+</wr-page>

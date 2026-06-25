@@ -1,0 +1,24 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-data-grid cols="main/lst23/data/{Attribute}*" [current]="valueOf('main/lst23/currentIndex')" [rows]="valueOf('main/lst23/data')">
+      <wr-content for="header[_be_att14]">
+        {{ 'Title' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att14]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att15]">
+        {{ 'Message' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att15]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+      <wr-content for="header[_be_att16]">
+        {{ 'Type' | wrLocalize }}
+      </wr-content>
+      <wr-content for="data[_be_att16]">
+        {{ valueOf('.', row) }}
+      </wr-content>
+    </wd-data-grid>
+  </wr-content>
+</wr-page>

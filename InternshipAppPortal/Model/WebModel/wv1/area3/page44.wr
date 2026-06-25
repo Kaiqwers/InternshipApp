@@ -1,0 +1,42 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page44" name="Manage Students Page" gr:x="215" gr:y="230">
+  <ViewComponents>
+    <Hierarchy id="wv1#area3#page44#hinu17" gr:x="0" gr:y="0" distinct="false" levelOrder="wv1#area3#page44#hinu17#hiulvl18">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$User"/>
+      <HierarchyLevel id="wv1#area3#page44#hinu17#hiulvl18" name="Student Level">
+        <DataBinding classServiceRes="InternshipAppPortalDataService$cls17"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att40"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att41"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att42"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att43"/>
+        <AssociationRoleChainAttribute classServiceRole="InternshipAppPortalDataService$role16"/>
+      </HierarchyLevel>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att44"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att45"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att46"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att47"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$userOID"/>
+      <Events>
+        <OnSelectEvent id="wv1#area3#page44#hinu17#oslte81" name="On Select Event 59">
+          <NavigationFlow id="wv1#area3#page44#hinu17#oslte81#nf147" to="wv1#area3#act77">
+            <ParameterBinding id="wv1#area3#page44#hinu17#oslte81#nf147#par917" name="studentProfile () - student_oid" source="data._be_role15$_be_att39" target="wv1#area3#act77.tlads0#ad14#ipd14#pdp84"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page44#hinu17#oslte82" name="On Select Event 60">
+          <NavigationFlow id="wv1#area3#page44#hinu17#oslte82#nf148" to="wv1#area3#act75">
+            <ParameterBinding id="wv1#area3#page44#hinu17#oslte82#nf148#par918" name="studentProfile () - student_oid" source="data._be_role15$_be_att39" target="wv1#area3#act75.tlads0#ad15#ipd15#pdp85"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page44#hinu17#oslte83" name="On Select Event 61">
+          <NavigationFlow id="wv1#area3#page44#hinu17#oslte83#nf149" to="wv1#area3#act71">
+            <ParameterBinding id="wv1#area3#page44#hinu17#oslte83#nf149#par919" name="studentProfile () - student_oid" source="data._be_role15$_be_att39" target="wv1#area3#act71.tlads0#ad16#ipd16#pdp86"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+      <ConditionalExpression id="wv1#area3#page44#hinu17#sc43" defaultPolicy="fill" booleanOperator="and">
+        <AttributesCondition id="wv1#area3#page44#hinu17#sc43#acond14" name="AttCondition10" predicate="eq" booleanOperator="or" implied="false">
+          <AttributesConditionAttr classServiceAttribute="InternshipAppPortalDataService$att45"/>
+        </AttributesCondition>
+      </ConditionalExpression>
+    </Hierarchy>
+  </ViewComponents>
+</Page>

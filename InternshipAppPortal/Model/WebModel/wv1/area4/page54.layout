@@ -1,0 +1,18 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-card>
+      <wr-content for="content">
+        <form>
+          <wd-input context="main/frm17/fld58" appearance="outline" [label]="'Name' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm17/fld59" appearance="outline" [label]="'Idustry' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm17/fld61" appearance="outline" [label]="'Website' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-input context="main/frm17/fld60" appearance="outline" [label]="'Description' | wrLocalize" [errorMessages]="valueOf('main/frm6/errorMessages')" [placeholder]="valueOf('value') | wrLocalize"></wd-input>
+          <wd-button context="main/frm17/oslte97" badgeColor="warning" [buttonText]="'Edit' | wrLocalize"></wd-button>
+        </form>
+      </wr-content>
+    </wd-card>
+  </wr-content>
+  <wr-content for="brand">
+    <wd-icon iconSetClass="fas" iconClass="fa-user-tie"></wd-icon>
+  </wr-content>
+</wr-page>

@@ -1,0 +1,7 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page42" name="Application Error Page" gr:x="530" gr:y="10">
+  <ViewComponents>
+    <Message id="wv1#area2#page42#msg9" name="Error" gr:x="0" gr:y="0">
+      <Message xml:space="preserve">Application was not created</Message>
+    </Message>
+  </ViewComponents>
+</Page>

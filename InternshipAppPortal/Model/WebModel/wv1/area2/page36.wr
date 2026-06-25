@@ -1,0 +1,50 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area2#page36" name="Internship Offers" protected="true" gr:x="925" gr:y="465">
+  <ViewComponents>
+    <Hierarchy id="wv1#area2#page36#hinu15" gr:x="0" gr:y="0" distinct="false" levelOrder="wv1#area2#page36#hinu15#hiulvl16">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls10"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att6"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att7"/>
+      <HierarchyLevel id="wv1#area2#page36#hinu15#hiulvl16" name="Internship Offers">
+        <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+        <AssociationRoleChainAttribute classServiceRole="InternshipAppPortalDataService$role10"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att28"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att29"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+        <ConditionalExpression id="wv1#area2#page36#hinu15#hiulvl16#sc36" defaultPolicy="fill" booleanOperator="and">
+          <AttributesCondition id="wv1#area2#page36#hinu15#hiulvl16#sc36#acond12" name="keyword_location_condition" predicate="contains" booleanOperator="or" implied="true" ignoreCase="true">
+            <AttributesConditionAttr classServiceAttribute="InternshipAppPortalDataService$att28"/>
+            <AttributesConditionAttr classServiceAttribute="InternshipAppPortalDataService$att26"/>
+          </AttributesCondition>
+        </ConditionalExpression>
+      </HierarchyLevel>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page36#hinu15#oslte73" name="On Select Event 28">
+          <NavigationFlow id="wv1#area2#page36#hinu15#oslte73#nf134" to="wv1#area2#page39#lst22">
+            <ParameterBinding id="wv1#area2#page36#hinu15#oslte73#nf134#par847" name="name () - company_name" source="data._be_att6" targetParameter="wv1#area2#page39#prd30"/>
+            <ParameterBinding id="wv1#area2#page36#hinu15#oslte73#nf134#par848" name="oid () - RoleCondition11 [oid]" source="data._be_att5" target="wv1#area2#page39#lst22#sc39#rcond22._be_att5"/>
+            <ParameterBinding id="wv1#area2#page36#hinu15#oslte73#nf134#par849" name="student_oid - PASSING" source="wv1#page16#prd15" passing="true"/>
+            <ParameterBinding id="wv1#area2#page36#hinu15#oslte73#nf134#par850" name="user_oid - PASSING" source="wv1#page16#prd14" passing="true"/>
+            <ParameterBinding id="wv1#area2#page36#hinu15#oslte73#nf134#par851" name="student_oid - student_oid" sourceParameter="wv1#area2#page36#prd26" targetParameter="wv1#area2#page39#prd31"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Hierarchy>
+    <Form id="wv1#area2#page36#frm13" name="Search Intenrhsip Offers Form" gr:x="260" gr:y="35">
+      <Field id="wv1#area2#page36#frm13#fld50" name="keyword" type="string" modifiable="true"/>
+      <Events>
+        <OnSelectEvent id="wv1#area2#page36#frm13#oslte74" name="On Select Event 24" validate="true">
+          <NavigationFlow id="wv1#area2#page36#frm13#oslte74#nf135" to="wv1#area2#page36#hinu15">
+            <ParameterBinding id="wv1#area2#page36#frm13#oslte74#nf135#par852" name="location - AttCondition7" source="{wv1#area2#page36#frm13#fld50}value" target="wv1#area2#page36#hinu15#hiulvl16#sc36#acond12"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Form>
+  </ViewComponents>
+  <Parameters>
+    <Parameter id="wv1#area2#page36#prd25" name="user_oid" type="string"/>
+    <Parameter id="wv1#area2#page36#prd26" name="student_oid" type="string"/>
+  </Parameters>
+</Page>

@@ -1,0 +1,23 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page50" name="Manage Offers Page" gr:x="1490" gr:y="230">
+  <ViewComponents>
+    <List id="wv1#area3#page50#lst27" gr:x="0" gr:y="0" checkable="false" distinct="false">
+      <DataBinding classServiceRes="InternshipAppPortalDataService$cls14"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att26"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att27"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att30"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att31"/>
+      <Events>
+        <OnSelectEvent id="wv1#area3#page50#lst27#oslte91" name="On Select Event 70" validate="true">
+          <NavigationFlow id="wv1#area3#page50#lst27#oslte91#nf173" to="wv1#area3#act72">
+            <ParameterBinding id="wv1#area3#page50#lst27#oslte91#nf173#par932" name="oid - offer_oid" source="data._be_att25" target="wv1#area3#act72.tlads0#ad20#ipd20#pdp93"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page50#lst27#oslte92" name="On Select Event 71" validate="true">
+          <NavigationFlow id="wv1#area3#page50#lst27#oslte92#nf174" to="wv1#area3#act76">
+            <ParameterBinding id="wv1#area3#page50#lst27#oslte92#nf174#par933" name="oid - offer_oid" source="data._be_att25" target="wv1#area3#act76.tlads0#ad21#ipd21#pdp94"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </List>
+  </ViewComponents>
+</Page>

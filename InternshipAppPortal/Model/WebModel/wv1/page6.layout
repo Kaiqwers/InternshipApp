@@ -1,0 +1,19 @@
+<wr-page>
+  <wr-content for="page-content">
+    <form>
+      <wd-input [errorMessages]="valueOf('main/frm4/errorMessages')" context="main/frm4/fld10" [label]="'Full Name' | wrLocalize" appearance="outline"></wd-input>
+      <wd-input context="main/frm4/fld13" appearance="outline" [label]="'Degree Program' | wrLocalize"></wd-input>
+      <wd-input context="main/frm4/fld11" [label]="'Year of Study' | wrLocalize" type="number" [min]="1950" [max]="2026" appearance="outline"></wd-input>
+      <wd-input [errorMessages]="valueOf('main/frm4/fld12/errorMessages')" context="main/frm4/fld12" [label]="'Student Code' | wrLocalize" appearance="outline"></wd-input>
+      <wd-grid>
+        <wd-row>
+          <wd-cell [width]="6"></wd-cell>
+          <wd-cell [width]="6">
+            <wd-button [buttonText]="'Create Profile' | wrLocalize" color="accent" context="main/frm4/oslte7"></wd-button>
+          </wd-cell>
+          <wd-cell [width]="6"></wd-cell>
+        </wd-row>
+      </wd-grid>
+    </form>
+  </wr-content>
+</wr-page>

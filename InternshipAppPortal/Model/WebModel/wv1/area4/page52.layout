@@ -1,0 +1,124 @@
+<wr-page>
+  <wr-content for="page-content">
+    <div style="padding: 24px; background: #f5f7fa; min-height: 100vh;">
+      <wd-grid columnGap="24px">
+        <wd-row>
+
+          <!-- LEFT SIDE: Application Details -->
+          <wd-cell [width]="6">
+            <wd-grid-list orientation="column" rows="value:valueOf('main/hinu19/data')" title="main/hinu19/currentIndex">
+              <wr-content for="blank-state">
+                <div style="text-align:center; padding:60px; color:#888;">{{ 'No results' | wrLocalize }}</div>
+              </wr-content>
+              <wr-content for="item">
+                <wd-grid-list rows="value:valueOf('main/hinu19/data/hiulvl20/data', row)">
+                  <wr-content for="blank-state">
+                    <div style="text-align:center; padding:20px; color:#888;">{{ 'No results' | wrLocalize }}</div>
+                  </wr-content>
+                  <wr-content for="item">
+                    <div style="background:#fff; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.08); padding:24px; margin-bottom:20px;">
+
+                      <!-- Application ID Banner -->
+                      <div style="background:#e8eaf6; border-radius:10px; padding:10px 16px; margin-bottom:20px;">
+                        <span style="font-size:14px; color:#3949ab; font-weight:700;">
+                          Application #{{ row?._parentKey }}
+                        </span>
+                      </div>
+
+                      <!-- Internship Offer -->
+                      <h3 style="font-size:15px; font-weight:700; color:#1a237e; margin:0 0 12px 0; border-bottom:2px solid #e8eaf6; padding-bottom:8px;">
+                        Internship Offer
+                      </h3>
+                      <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px;">
+                        <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                          <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Title</p>
+                          <p style="margin:0; font-size:14px; color:#222; font-weight:500;">{{ row?._be_att26 }}</p>
+                        </div>
+                        <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                          <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Location</p>
+                          <p style="margin:0; font-size:14px; color:#222;">{{ row?._be_att28 }}</p>
+                        </div>
+                        <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                          <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Deadline</p>
+                          <p style="margin:0; font-size:14px; color:#e65100;">{{ row?._be_att29 | date:'shortDate' }}</p>
+                        </div>
+                        <div style="background:#f8f9ff; border-radius:10px; padding:12px;">
+                          <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Status</p>
+                          <p [ngStyle]="{
+                            'margin':'0',
+                            'font-size':'13px',
+                            'font-weight':'600',
+                            'color': row?._be_att30 === 'Open' ? '#2e7d32' : '#c62828'
+                          }">{{ row?._be_att30 }}</p>
+                        </div>
+                        <div style="background:#f8f9ff; border-radius:10px; padding:12px; grid-column:span 2;">
+                          <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Description</p>
+                          <p style="margin:0; font-size:14px; color:#555;">{{ row?._be_att27 }}</p>
+                        </div>
+                      </div>
+
+                      <!-- Applicant -->
+                      <h3 style="font-size:15px; font-weight:700; color:#1a237e; margin:0 0 12px 0; border-bottom:2px solid #e8eaf6; padding-bottom:8px;">
+                        Applicant
+                      </h3>
+                      <wd-list infos="main/hinu19/data/hiulvl20/data/hiulvl21/data/{Attribute}*" rows="value:valueOf('main/hinu19/data/hiulvl20/data/hiulvl21/data', row)">
+                        <wr-content for="blank-state">
+                          <p style="color:#888; font-style:italic;">No student data</p>
+                        </wr-content>
+                        <wr-content for="info[_be_att40]">
+                          <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                            <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Full Name</p>
+                            <p style="margin:0; font-size:14px; font-weight:600; color:#222;">{{ valueOf('.', row) }}</p>
+                          </div>
+                        </wr-content>
+                        <wr-content for="info[_be_att41]">
+                          <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                            <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Student Code</p>
+                            <p style="margin:0; font-size:14px; color:#222;">{{ valueOf('.', row) }}</p>
+                          </div>
+                        </wr-content>
+                        <wr-content for="info[_be_att42]">
+                          <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                            <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Degree Program</p>
+                            <p style="margin:0; font-size:14px; color:#222;">{{ valueOf('.', row) }}</p>
+                          </div>
+                        </wr-content>
+                        <wr-content for="info[_be_att43]">
+                          <div style="background:#f0f4ff; border-radius:10px; padding:12px; margin-bottom:8px;">
+                            <p style="margin:0 0 4px 0; font-size:11px; color:#888; text-transform:uppercase; font-weight:600;">Year of Study</p>
+                            <p style="margin:0; font-size:14px; color:#222;">{{ valueOf('.', row) }}</p>
+                          </div>
+                        </wr-content>
+                      </wd-list>
+
+                    </div>
+                  </wr-content>
+                </wd-grid-list>
+              </wr-content>
+            </wd-grid-list>
+          </wd-cell>
+
+          <!-- RIGHT SIDE: Review Form -->
+          <wd-cell [width]="6">
+            <div style="background:#fff; border-radius:16px; box-shadow:0 4px 16px rgba(0,0,0,0.08); padding:24px; position:sticky; top:24px;">
+              <h3 style="font-size:15px; font-weight:700; color:#1a237e; margin:0 0 20px 0; border-bottom:2px solid #e8eaf6; padding-bottom:8px;">
+                Review Application
+              </h3>
+              <form>
+                <wd-textarea context="main/frm16/fld57" [label]="'Notes' | wrLocalize" appearance="outline" style="width:100%;">
+                </wd-textarea>
+              </form>
+              <div style="margin-top:20px; display:flex; gap:12px;">
+                <wd-button color="success" context="main/frm16/oslte95" [buttonText]="'Approve' | wrLocalize" style="flex:1;">
+                </wd-button>
+                <wd-button context="main/frm16/oslte94" [buttonText]="'Reject' | wrLocalize" color="warn" style="flex:1;">
+                </wd-button>
+              </div>
+            </div>
+          </wd-cell>
+
+        </wd-row>
+      </wd-grid>
+    </div>
+  </wr-content>
+</wr-page>

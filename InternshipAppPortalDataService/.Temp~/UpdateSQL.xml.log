@@ -1,0 +1,26 @@
+[25 May 2026 01:45:50] DEBUG Executing SQL script
+[25 May 2026 01:45:50] INFO ================================================================================
+[25 May 2026 01:45:50] INFO onError= 'stop'
+[25 May 2026 01:45:50] INFO encoding= ''
+[25 May 2026 01:45:50] INFO statementSeparator= ';'
+[25 May 2026 01:45:50] INFO eventSocketPort= '27930'
+[25 May 2026 01:45:50] INFO outputLogPath= 'C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\UpdateSQL.xml.log'
+[25 May 2026 01:45:50] INFO url= 'jdbc:postgresql://localhost:5432/internship_db'
+[25 May 2026 01:45:50] INFO password= '1234'
+[25 May 2026 01:45:50] INFO outputPath= 'C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\UpdateSQL.xml'
+[25 May 2026 01:45:50] INFO driverClass= 'org.postgresql.Driver'
+[25 May 2026 01:45:50] INFO sqlScript= 'C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\UpdateSQL.sql'
+[25 May 2026 01:45:50] INFO autoCommit= 'false'
+[25 May 2026 01:45:50] INFO derby.system.home= 'C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\.metadata\.plugins\com.webratio.commons.db\derby'
+[25 May 2026 01:45:50] INFO username= 'postgres'
+[25 May 2026 01:45:50] INFO ================================================================================
+[25 May 2026 01:45:50] INFO Connecting to the Database...
+[25 May 2026 01:45:52] INFO Database connection estabilished
+[25 May 2026 01:45:52] INFO transaction isolation: 2
+[25 May 2026 01:45:52] DEBUG ================================================================================
+[25 May 2026 01:45:52] DEBUG Executing SQL script file: C:\WebRatio\WebRatio Platform Community 9.3.2\workspace\InternshipAppPortalDataService\.Temp~\UpdateSQL.sql
+[25 May 2026 01:45:52] DEBUG Executing statement:  create view "public"."company_view" as select AL1."oid" as "s_oid", AL2."oid" as "t_oid" from  "public"."internship_offer" AL1 , "public"."company" AL2 where AL1."company_toid" = AL2."oid"
+[25 May 2026 01:45:52] DEBUG ================================================================================
+[25 May 2026 01:45:52] DEBUG SQL SCRIPT SUCCESSFULLY EXECUTED
+[25 May 2026 01:45:52] INFO Database connection closed
+[25 May 2026 01:45:52] DEBUG Total time: 1630 milliseconds

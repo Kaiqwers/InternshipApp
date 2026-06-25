@@ -1,0 +1,74 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad5" name="Edit Company" defaultSuccessPortDefinition="tlads0#ad5#spd7" defaultErrorPortDefinition="tlads0#ad5#epd7">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad5#ipd5" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad5#ipd5#sf20" to="tlads0#ad5#act18">
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par378" source="tlads0#ad5#ipd5#pdp37" target="tlads0#ad5#act18.InternshipAppPortalDataService$pdp41" name="company_oid - company_oid"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par379" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par380" source="tlads0#ad5#ipd5#pdp41" target="tlads0#ad5#act18.InternshipAppPortalDataService$pdp43" name="description - description"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par381" source="tlads0#ad5#ipd5#pdp40" target="tlads0#ad5#act18.InternshipAppPortalDataService$pdp42" name="industry - industry"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par382" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par383" source="tlads0#ad5#ipd5#pdp39" target="tlads0#ad5#act18.InternshipAppPortalDataService$pdp44" name="name - name"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par384" source="tlads0#ad5#ipd5#pdp38" target="tlads0#ad5#act18.InternshipAppPortalDataService$pdp45" name="website - website"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par385" source="tlads0#ad5#ipd5#pdp37" passing="true" name="company_oid - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par386" source="tlads0#ad5#ipd5#pdp41" passing="true" name="description - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par387" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par388" source="tlads0#ad5#ipd5#pdp40" passing="true" name="industry - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par389" source="tlads0#ad5#ipd5#pdp39" passing="true" name="name - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par390" source="tlads0#ad5#ipd5#pdp38" passing="true" name="website - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par459" source="tlads0#ad5#ipd5#pdp49" passing="true" name="email - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par460" source="tlads0#ad5#ipd5#pdp48" passing="true" name="role - PASSING"/>
+      <ParameterBinding id="tlads0#ad5#ipd5#sf20#par461" source="tlads0#ad5#ipd5#pdp47" passing="true" name="user_oid - PASSING"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp37" name="company_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp38" name="website" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp39" name="name" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp40" name="industry" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp41" name="description" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp47" name="user_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp48" name="role" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#ipd5#pdp49" name="email" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad5#spd7" name="Success Port" gr:x="0" gr:y="30">
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp42" name="company_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp43" name="name" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp44" name="website" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp45" name="description" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp46" name="industry" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp50" name="user_oid" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp51" name="email" array="true"/>
+    <PortDefinitionParameter id="tlads0#ad5#spd7#pdp52" name="role" array="true"/>
+  </SuccessPortDefinition>
+  <ErrorPortDefinition id="tlads0#ad5#epd7" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad5#act18" gr:x="420" gr:y="130" actionServiceRes="InternshipAppPortalDataService$ada4">
+    <Events>
+      <SuccessEvent id="tlads0#ad5#act18#scce23">
+        <SuccessFlow id="tlads0#ad5#act18#scce23#sf21" to="tlads0#ad5#spd7">
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par437" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par385" passing="true" name="company_oid - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par438" source="country" passing="true" name="Country - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par439" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par386" passing="true" name="description - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par440" source="identityToken" passing="true" name="Identity Token - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par442" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par388" passing="true" name="industry - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par443" source="language" passing="true" name="Language - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par444" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par389" passing="true" name="name - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par445" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par390" passing="true" name="website - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par446" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par385" target="tlads0#ad5#spd7#pdp42" name="company_oid - PASSING - company_oid"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par447" sourceImplicitParameter="country" targetImplicitParameter="country" name="Country - Country"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par448" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par386" target="tlads0#ad5#spd7#pdp45" name="description - PASSING - description"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par449" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par388" target="tlads0#ad5#spd7#pdp46" name="industry - PASSING - industry"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par450" sourceImplicitParameter="language" targetImplicitParameter="language" name="Language - Language"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par451" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par389" target="tlads0#ad5#spd7#pdp43" name="name - PASSING - name"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par452" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par390" target="tlads0#ad5#spd7#pdp44" name="website - PASSING - website"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par462" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par459" target="tlads0#ad5#spd7#pdp51" name="email - PASSING - email"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par463" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par460" target="tlads0#ad5#spd7#pdp52" name="role - PASSING - role"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par464" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par461" target="tlads0#ad5#spd7#pdp50" name="user_oid - PASSING - user_oid"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par465" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par459" passing="true" name="email - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par466" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par460" passing="true" name="role - PASSING - PASSING"/>
+          <ParameterBinding id="tlads0#ad5#act18#scce23#sf21#par467" sourceParameterBinding="tlads0#ad5#ipd5#sf20#par461" passing="true" name="user_oid - PASSING - PASSING"/>
+        </SuccessFlow>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad5#act18#erre21">
+        <ErrorFlow id="tlads0#ad5#act18#erre21#ef15" to="tlads0#ad5#epd7" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>

@@ -1,0 +1,45 @@
+<Page xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="wv1#area3#page45" name="Manage Companies Page" gr:x="915" gr:y="290">
+  <ViewComponents>
+    <Hierarchy id="wv1#area3#page45#hinu18" gr:x="0" gr:y="0" distinct="false" levelOrder="wv1#area3#page45#hinu18#hiulvl19">
+      <HierarchyLevel id="wv1#area3#page45#hinu18#hiulvl19" name="Company Level">
+        <DataBinding classServiceRes="InternshipAppPortalDataService$cls10"/>
+        <AssociationRoleChainAttribute classServiceRole="InternshipAppPortalDataService$role8"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att5"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att6"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att7"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att8"/>
+        <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att9"/>
+      </HierarchyLevel>
+      <DataBinding classServiceRes="InternshipAppPortalDataService$User"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att44"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att45"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att46"/>
+      <DisplayAttributes classServiceAttribute="InternshipAppPortalDataService$att47"/>
+      <ConditionalExpression id="wv1#area3#page45#hinu18#sc44" defaultPolicy="fill" booleanOperator="and">
+        <AttributesCondition id="wv1#area3#page45#hinu18#sc44#acond15" name="AttCondition11" predicate="eq" booleanOperator="or" implied="false">
+          <AttributesConditionAttr classServiceAttribute="InternshipAppPortalDataService$att45"/>
+        </AttributesCondition>
+      </ConditionalExpression>
+      <Events>
+        <OnSelectEvent id="wv1#area3#page45#hinu18#oslte84" name="On Select Event 66">
+          <NavigationFlow id="wv1#area3#page45#hinu18#oslte84#nf150" to="wv1#area3#act74">
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte84#nf150#par920" name="companyProfile () - company_oid" source="data._be_role7$_be_att5" target="wv1#area3#act74.tlads0#ad17#ipd17#pdp88"/>
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte84#nf150#par921" name="&quot;Active&quot; - status" sourceValue="Active" target="wv1#area3#act74.tlads0#ad17#ipd17#pdp87"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page45#hinu18#oslte85" name="On Select Event 67">
+          <NavigationFlow id="wv1#area3#page45#hinu18#oslte85#nf151" to="wv1#area3#act73">
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte85#nf151#par922" name="companyProfile () - company_oid" source="data._be_role7$_be_att5" target="wv1#area3#act73.tlads0#ad18#ipd18#pdp90"/>
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte85#nf151#par923" name="&quot;Suspended&quot; - status" sourceValue="Suspended" target="wv1#area3#act73.tlads0#ad18#ipd18#pdp89"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+        <OnSelectEvent id="wv1#area3#page45#hinu18#oslte86" name="On Select Event 68">
+          <NavigationFlow id="wv1#area3#page45#hinu18#oslte86#nf152" to="wv1#area3#act78">
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte86#nf152#par924" name="companyProfile () - company_oid" source="data._be_role7$_be_att5" target="wv1#area3#act78.tlads0#ad19#ipd19#pdp91"/>
+            <ParameterBinding id="wv1#area3#page45#hinu18#oslte86#nf152#par925" name="&quot;Banned&quot; - status" sourceValue="Banned" target="wv1#area3#act78.tlads0#ad19#ipd19#pdp92"/>
+          </NavigationFlow>
+        </OnSelectEvent>
+      </Events>
+    </Hierarchy>
+  </ViewComponents>
+</Page>

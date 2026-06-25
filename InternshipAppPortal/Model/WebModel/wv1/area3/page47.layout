@@ -1,0 +1,77 @@
+<wr-page>
+  <wr-content for="page-content">
+    <wd-page-layout>
+      <wr-content for="content-breadcrumb">
+        <h1>
+          {{ 'Report' | wrLocalize }}
+        </h1>
+      </wr-content>
+      <wr-content for="content-page-title">
+     
+      </wr-content>
+      <wr-content for="content">
+           <wd-data-grid [rows]="valueOf('main/lst25/data')" [current]="valueOf('main/lst25/currentIndex')" cols="main/lst25/data/{Attribute}*">
+          <wr-content for="header[_be_att37]">
+            {{ 'Status' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att37]">
+            {{ valueOf('.', row) }}
+          </wr-content>
+          <wr-content for="header[_be_att38]">
+            {{ 'Applied At' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att38]">
+            {{ valueOf('.', row) | date:'wr-timestamp' }}
+          </wr-content>
+          <wr-content for="header-actions">
+            <h3>
+              {{ 'Applications' | wrLocalize }}
+            </h3>
+          </wr-content>
+        </wd-data-grid>
+        
+        <wd-data-grid cols="main/lst26/data/{Attribute}*" [current]="valueOf('main/lst26/currentIndex')" [rows]="valueOf('main/lst26/data')">
+          <wr-content for="header[_be_att26]">
+            {{ 'Title' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att26]">
+            {{ valueOf('.', row) }}
+          </wr-content>
+          <wr-content for="header[_be_att27]">
+            {{ 'Description' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att27]">
+            {{ valueOf('.', row) }}
+          </wr-content>
+          <wr-content for="header-actions">
+            <h3>
+              {{ 'Internship Offers' | wrLocalize }}
+            </h3>
+          </wr-content>
+        </wd-data-grid>
+                <wd-data-grid [rows]="valueOf('main/lst24/data')" [current]="valueOf('main/lst24/currentIndex')" cols="main/lst24/data/{Attribute}*">
+          <wr-content for="header[_be_att44]">
+            {{ 'Email' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att44]">
+            {{ valueOf('.', row) }}
+          </wr-content>
+          <wr-content for="header[_be_att45]">
+            {{ 'Role' | wrLocalize }}
+          </wr-content>
+          <wr-content for="data[_be_att45]">
+            {{ valueOf('.', row) }}
+          </wr-content>
+          <wr-content for="header-actions">
+            <h3>
+              {{ 'Users' | wrLocalize }}
+            </h3>
+          </wr-content>
+        </wd-data-grid>
+      </wr-content>
+      <wr-content for="footer">
+
+      </wr-content>
+    </wd-page-layout>
+  </wr-content>
+</wr-page>

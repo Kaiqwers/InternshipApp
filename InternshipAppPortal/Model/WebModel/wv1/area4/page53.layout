@@ -1,0 +1,40 @@
+<wr-page>
+  <wr-content for="page-content">
+    <div style="padding: 24px; background: #f5f7fa; min-height: 100vh;">
+      <h2 style="margin: 0 0 24px 0; font-size: 22px; font-weight: 700; color: #1a237e;">
+        {{ 'Received Applications' | wrLocalize }}
+      </h2>
+      <wd-list actionsOnRight="main/lst29/data/oslte96" infos="main/lst29/data/{Attribute}*" [current]="valueOf('main/lst29/currentIndex')" rows="value:valueOf('main/lst29/data')">
+
+        <wr-content for="blank-state">
+          <div style="text-align: center; padding: 60px 20px; color: #888; font-size: 16px;">
+            {{ 'No results' | wrLocalize }}
+          </div>
+        </wr-content>
+
+        <wr-content for="info[_be_att36]">
+          <span style="display: inline-block;            background: #e8eaf6;            color: #3949ab;            font-weight: 700;            font-size: 13px;            padding: 4px 10px;            border-radius: 12px;            min-width: 40px;            text-align: center;">
+            #{{ valueOf('.', row) | number:'wr-integer' }}
+          </span>
+        </wr-content>
+
+        <wr-content for="info[_be_att37]">
+          <span [ngStyle]="{            'display': 'inline-block',            'padding': '4px 12px',            'border-radius': '12px',            'font-size': '12px',            'font-weight': '600',            'background': valueOf('.', row) === 'Pending' ? '#fff8e1' : valueOf('.', row) === 'Approved' ? '#e8f5e9' : '#ffebee',            'color': valueOf('.', row) === 'Pending' ? '#f57f17' : valueOf('.', row) === 'Approved' ? '#2e7d32' : '#c62828'          }">
+            {{ valueOf('.', row) }}
+          </span>
+        </wr-content>
+
+        <wr-content for="info[_be_att38]">
+          <span style="color: #666; font-size: 13px;">
+            {{ valueOf('.', row) | date:'wr-timestamp' }}
+          </span>
+        </wr-content>
+
+        <wr-content for="actionsOnRight[oslte96]">
+          <wd-button context="." [buttonText]="'View' | wrLocalize" color="primary" style="min-width: 80px;"></wd-button>
+        </wr-content>
+
+      </wd-list>
+    </div>
+  </wr-content>
+</wr-page>

@@ -1,0 +1,22 @@
+<ActionDefinition xmlns:gr="http://www.webratio.com/2006/WebML/Graph" id="tlads0#ad16" name="Activate User" defaultSuccessPortDefinition="tlads0#ad16#spd19" defaultErrorPortDefinition="tlads0#ad16#epd18">
+  <Operations/>
+  <InputPortDefinition id="tlads0#ad16#ipd16" gr:x="0" gr:y="30">
+    <SuccessFlow id="tlads0#ad16#ipd16#sf60" to="tlads0#ad16#act54">
+      <ParameterBinding id="tlads0#ad16#ipd16#sf60#par820" sourceValue="Active" target="tlads0#ad16#act54.InternshipAppPortalDataService$pdp98" name="&quot;Active&quot; - status"/>
+      <ParameterBinding id="tlads0#ad16#ipd16#sf60#par821" source="tlads0#ad16#ipd16#pdp86" target="tlads0#ad16#act54.InternshipAppPortalDataService$pdp97" name="student_oid - student_oid"/>
+    </SuccessFlow>
+    <PortDefinitionParameter id="tlads0#ad16#ipd16#pdp86" name="student_oid" array="true"/>
+  </InputPortDefinition>
+  <SuccessPortDefinition id="tlads0#ad16#spd19" name="Success Port" gr:x="0" gr:y="30"/>
+  <ErrorPortDefinition id="tlads0#ad16#epd18" name="Error Port" gr:x="0" gr:y="300"/>
+  <Action id="tlads0#ad16#act54" gr:x="485" gr:y="155" actionServiceRes="InternshipAppPortalDataService$ada12">
+    <Events>
+      <SuccessEvent id="tlads0#ad16#act54#scce63">
+        <SuccessFlow id="tlads0#ad16#act54#scce63#sf61" to="tlads0#ad16#spd19" automaticCoupling="true"/>
+      </SuccessEvent>
+      <ErrorEvent id="tlads0#ad16#act54#erre64">
+        <ErrorFlow id="tlads0#ad16#act54#erre64#ef36" to="tlads0#ad16#epd18" automaticCoupling="true"/>
+      </ErrorEvent>
+    </Events>
+  </Action>
+</ActionDefinition>
